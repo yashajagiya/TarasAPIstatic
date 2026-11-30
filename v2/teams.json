@@ -25,7 +25,7 @@
     ],
     "standings": {
       "rank": 1,
-      "points": 666,
+      "points": 709,
       "races": [
         {
           "round": 1,
@@ -215,9 +215,9 @@
           "round": 24,
           "race_code": "QAT",
           "race_name": "Qatar Airways Qatar Grand Prix",
-          "played": false,
-          "points": 0,
-          "display_value": ""
+          "played": true,
+          "points": 43,
+          "display_value": "43"
         },
         {
           "round": 25,
@@ -285,7 +285,7 @@
     ],
     "standings": {
       "rank": 2,
-      "points": 517,
+      "points": 531,
       "races": [
         {
           "round": 1,
@@ -475,9 +475,9 @@
           "round": 24,
           "race_code": "QAT",
           "race_name": "Qatar Airways Qatar Grand Prix",
-          "played": false,
-          "points": 0,
-          "display_value": ""
+          "played": true,
+          "points": 14,
+          "display_value": "14"
         },
         {
           "round": 25,
@@ -545,7 +545,7 @@
     ],
     "standings": {
       "rank": 3,
-      "points": 440,
+      "points": 456,
       "races": [
         {
           "round": 1,
@@ -735,9 +735,9 @@
           "round": 24,
           "race_code": "QAT",
           "race_name": "Qatar Airways Qatar Grand Prix",
-          "played": false,
-          "points": 0,
-          "display_value": ""
+          "played": true,
+          "points": 16,
+          "display_value": "16"
         },
         {
           "round": 25,
@@ -805,7 +805,7 @@
     ],
     "standings": {
       "rank": 4,
-      "points": 431,
+      "points": 456,
       "races": [
         {
           "round": 1,
@@ -995,9 +995,9 @@
           "round": 24,
           "race_code": "QAT",
           "race_name": "Qatar Airways Qatar Grand Prix",
-          "played": false,
-          "points": 0,
-          "display_value": ""
+          "played": true,
+          "points": 25,
+          "display_value": "25"
         },
         {
           "round": 25,
@@ -1066,7 +1066,7 @@
     ],
     "standings": {
       "rank": 5,
-      "points": 114,
+      "points": 116,
       "races": [
         {
           "round": 1,
@@ -1256,9 +1256,9 @@
           "round": 24,
           "race_code": "QAT",
           "race_name": "Qatar Airways Qatar Grand Prix",
-          "played": false,
-          "points": 0,
-          "display_value": ""
+          "played": true,
+          "points": 2,
+          "display_value": "2"
         },
         {
           "round": 25,
@@ -1516,9 +1516,9 @@
           "round": 24,
           "race_code": "QAT",
           "race_name": "Qatar Airways Qatar Grand Prix",
-          "played": false,
+          "played": true,
           "points": 0,
-          "display_value": ""
+          "display_value": "-"
         },
         {
           "round": 25,
@@ -1776,9 +1776,9 @@
           "round": 24,
           "race_code": "QAT",
           "race_name": "Qatar Airways Qatar Grand Prix",
-          "played": false,
+          "played": true,
           "points": 0,
-          "display_value": ""
+          "display_value": "-"
         },
         {
           "round": 25,
@@ -1846,7 +1846,7 @@
     ],
     "standings": {
       "rank": 8,
-      "points": 28,
+      "points": 29,
       "races": [
         {
           "round": 1,
@@ -2036,9 +2036,9 @@
           "round": 24,
           "race_code": "QAT",
           "race_name": "Qatar Airways Qatar Grand Prix",
-          "played": false,
-          "points": 0,
-          "display_value": ""
+          "played": true,
+          "points": 1,
+          "display_value": "1"
         },
         {
           "round": 25,
@@ -2296,9 +2296,9 @@
           "round": 24,
           "race_code": "QAT",
           "race_name": "Qatar Airways Qatar Grand Prix",
-          "played": false,
+          "played": true,
           "points": 0,
-          "display_value": ""
+          "display_value": "-"
         },
         {
           "round": 25,
@@ -2556,9 +2556,9 @@
           "round": 24,
           "race_code": "QAT",
           "race_name": "Qatar Airways Qatar Grand Prix",
-          "played": false,
+          "played": true,
           "points": 0,
-          "display_value": ""
+          "display_value": "-"
         },
         {
           "round": 25,
@@ -2816,9 +2816,9 @@
           "round": 24,
           "race_code": "QAT",
           "race_name": "Qatar Airways Qatar Grand Prix",
-          "played": false,
+          "played": true,
           "points": 0,
-          "display_value": ""
+          "display_value": "-"
         },
         {
           "round": 25,

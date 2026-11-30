@@ -1253,7 +1253,11 @@
         "time": "18:00:00Z"
       }
     },
-    "winner": null
+    "winner": {
+      "drivernumber": 12,
+      "fullName": "Kimi Antonelli",
+      "teamWinner": "Mercedes"
+    }
   },
   {
     "round": 23,

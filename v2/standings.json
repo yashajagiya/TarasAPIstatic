@@ -10,7 +10,7 @@
       "code": "ANT",
       "team_name": "Mercedes",
       "nationality": "Italy",
-      "points": 402,
+      "points": 427,
       "races": [
         {
           "round": 1,
@@ -200,9 +200,9 @@
           "round": 24,
           "race_code": "QAT",
           "race_name": "Qatar Airways Qatar Grand Prix",
-          "played": false,
-          "points": 0,
-          "display_value": ""
+          "played": true,
+          "points": 25,
+          "display_value": "25"
         },
         {
           "round": 25,
@@ -223,7 +223,7 @@
       "code": "VER",
       "team_name": "Red Bull Racing",
       "nationality": "Netherlands",
-      "points": 304,
+      "points": 316,
       "races": [
         {
           "round": 1,
@@ -413,9 +413,9 @@
           "round": 24,
           "race_code": "QAT",
           "race_name": "Qatar Airways Qatar Grand Prix",
-          "played": false,
-          "points": 0,
-          "display_value": ""
+          "played": true,
+          "points": 12,
+          "display_value": "12"
         },
         {
           "round": 25,
@@ -429,6 +429,219 @@
     },
     {
       "rank": 3,
+      "driver_id": "george-russell",
+      "driver_number": 63,
+      "name": "George Russell",
+      "short_name": "G. Russell",
+      "code": "RUS",
+      "team_name": "Mercedes",
+      "nationality": "Britain",
+      "points": 282,
+      "races": [
+        {
+          "round": 1,
+          "race_code": "AUS",
+          "race_name": "Qatar Airways Australian Grand Prix",
+          "played": true,
+          "points": 25,
+          "display_value": "25"
+        },
+        {
+          "round": 2,
+          "race_code": "CHN",
+          "race_name": "Heineken Chinese Grand Prix",
+          "played": true,
+          "points": 26,
+          "display_value": "26"
+        },
+        {
+          "round": 3,
+          "race_code": "JPN",
+          "race_name": "Aramco Japanese Grand Prix",
+          "played": true,
+          "points": 12,
+          "display_value": "12"
+        },
+        {
+          "round": 4,
+          "race_code": "BRN",
+          "race_name": "Gulf Air Bahrain Grand Prix",
+          "played": false,
+          "points": 0,
+          "display_value": ""
+        },
+        {
+          "round": 5,
+          "race_code": "SAU",
+          "race_name": "STC Saudi Arabian Grand Prix",
+          "played": false,
+          "points": 0,
+          "display_value": ""
+        },
+        {
+          "round": 6,
+          "race_code": "MIA",
+          "race_name": "Crypto.com Miami Grand Prix",
+          "played": true,
+          "points": 17,
+          "display_value": "17"
+        },
+        {
+          "round": 7,
+          "race_code": "CAN",
+          "race_name": "Lenovo Canadian Grand Prix",
+          "played": true,
+          "points": 8,
+          "display_value": "8"
+        },
+        {
+          "round": 8,
+          "race_code": "MCO",
+          "race_name": "Monaco Grand Prix",
+          "played": true,
+          "points": 0,
+          "display_value": "-"
+        },
+        {
+          "round": 9,
+          "race_code": "BAR",
+          "race_name": "MSC Cruises Barcelona-Catalunya Grand Prix",
+          "played": true,
+          "points": 18,
+          "display_value": "18"
+        },
+        {
+          "round": 10,
+          "race_code": "AUT",
+          "race_name": "Lenovo Austrian Grand Prix",
+          "played": true,
+          "points": 25,
+          "display_value": "25"
+        },
+        {
+          "round": 11,
+          "race_code": "GBR",
+          "race_name": "Pirelli British Grand Prix",
+          "played": true,
+          "points": 23,
+          "display_value": "23"
+        },
+        {
+          "round": 12,
+          "race_code": "BEL",
+          "race_name": "Moët & Chandon Belgian Grand Prix",
+          "played": true,
+          "points": 0,
+          "display_value": "-"
+        },
+        {
+          "round": 13,
+          "race_code": "HUN",
+          "race_name": "AWS Hungarian Grand Prix",
+          "played": true,
+          "points": 6,
+          "display_value": "6"
+        },
+        {
+          "round": 14,
+          "race_code": "NLD",
+          "race_name": "Heineken Dutch Grand Prix",
+          "played": true,
+          "points": 23,
+          "display_value": "23"
+        },
+        {
+          "round": 15,
+          "race_code": "ITA",
+          "race_name": "Pirelli Italian Grand Prix",
+          "played": true,
+          "points": 18,
+          "display_value": "18"
+        },
+        {
+          "round": 16,
+          "race_code": "ESP",
+          "race_name": "Tag Heuer Spanish Grand Prix",
+          "played": true,
+          "points": 10,
+          "display_value": "10"
+        },
+        {
+          "round": 17,
+          "race_code": "AZE",
+          "race_name": "Qatar Airways Azerbaijan Grand Prix",
+          "played": true,
+          "points": 25,
+          "display_value": "25"
+        },
+        {
+          "round": 18,
+          "race_code": "MYS",
+          "race_name": "Gulf Air Bahrain Grand Prix in Malaysia",
+          "played": true,
+          "points": 0,
+          "display_value": "-"
+        },
+        {
+          "round": 19,
+          "race_code": "SGP",
+          "race_name": "Singapore Airlines Singapore Grand Prix",
+          "played": true,
+          "points": 2,
+          "display_value": "2"
+        },
+        {
+          "round": 20,
+          "race_code": "USA",
+          "race_name": "MSC Cruises United States Grand Prix",
+          "played": true,
+          "points": 4,
+          "display_value": "4"
+        },
+        {
+          "round": 21,
+          "race_code": "MEX",
+          "race_name": "Mexico City Grand Prix",
+          "played": true,
+          "points": 8,
+          "display_value": "8"
+        },
+        {
+          "round": 22,
+          "race_code": "BRA",
+          "race_name": "MSC Cruises São Paulo Grand Prix",
+          "played": true,
+          "points": 12,
+          "display_value": "12"
+        },
+        {
+          "round": 23,
+          "race_code": "LAS",
+          "race_name": "Heineken Las Vegas Grand Prix",
+          "played": true,
+          "points": 2,
+          "display_value": "2"
+        },
+        {
+          "round": 24,
+          "race_code": "QAT",
+          "race_name": "Qatar Airways Qatar Grand Prix",
+          "played": true,
+          "points": 18,
+          "display_value": "18"
+        },
+        {
+          "round": 25,
+          "race_code": "UAE",
+          "race_name": "Etihad Airways Abu Dhabi Grand Prix",
+          "played": false,
+          "points": 0,
+          "display_value": ""
+        }
+      ]
+    },
+    {
+      "rank": 4,
       "driver_id": "lewis-hamilton",
       "driver_number": 44,
       "name": "Lewis Hamilton",
@@ -436,7 +649,7 @@
       "code": "HAM",
       "team_name": "Ferrari",
       "nationality": "Britain",
-      "points": 267,
+      "points": 275,
       "races": [
         {
           "round": 1,
@@ -626,222 +839,9 @@
           "round": 24,
           "race_code": "QAT",
           "race_name": "Qatar Airways Qatar Grand Prix",
-          "played": false,
-          "points": 0,
-          "display_value": ""
-        },
-        {
-          "round": 25,
-          "race_code": "UAE",
-          "race_name": "Etihad Airways Abu Dhabi Grand Prix",
-          "played": false,
-          "points": 0,
-          "display_value": ""
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "driver_id": "george-russell",
-      "driver_number": 63,
-      "name": "George Russell",
-      "short_name": "G. Russell",
-      "code": "RUS",
-      "team_name": "Mercedes",
-      "nationality": "Britain",
-      "points": 264,
-      "races": [
-        {
-          "round": 1,
-          "race_code": "AUS",
-          "race_name": "Qatar Airways Australian Grand Prix",
-          "played": true,
-          "points": 25,
-          "display_value": "25"
-        },
-        {
-          "round": 2,
-          "race_code": "CHN",
-          "race_name": "Heineken Chinese Grand Prix",
-          "played": true,
-          "points": 26,
-          "display_value": "26"
-        },
-        {
-          "round": 3,
-          "race_code": "JPN",
-          "race_name": "Aramco Japanese Grand Prix",
-          "played": true,
-          "points": 12,
-          "display_value": "12"
-        },
-        {
-          "round": 4,
-          "race_code": "BRN",
-          "race_name": "Gulf Air Bahrain Grand Prix",
-          "played": false,
-          "points": 0,
-          "display_value": ""
-        },
-        {
-          "round": 5,
-          "race_code": "SAU",
-          "race_name": "STC Saudi Arabian Grand Prix",
-          "played": false,
-          "points": 0,
-          "display_value": ""
-        },
-        {
-          "round": 6,
-          "race_code": "MIA",
-          "race_name": "Crypto.com Miami Grand Prix",
-          "played": true,
-          "points": 17,
-          "display_value": "17"
-        },
-        {
-          "round": 7,
-          "race_code": "CAN",
-          "race_name": "Lenovo Canadian Grand Prix",
           "played": true,
           "points": 8,
           "display_value": "8"
-        },
-        {
-          "round": 8,
-          "race_code": "MCO",
-          "race_name": "Monaco Grand Prix",
-          "played": true,
-          "points": 0,
-          "display_value": "-"
-        },
-        {
-          "round": 9,
-          "race_code": "BAR",
-          "race_name": "MSC Cruises Barcelona-Catalunya Grand Prix",
-          "played": true,
-          "points": 18,
-          "display_value": "18"
-        },
-        {
-          "round": 10,
-          "race_code": "AUT",
-          "race_name": "Lenovo Austrian Grand Prix",
-          "played": true,
-          "points": 25,
-          "display_value": "25"
-        },
-        {
-          "round": 11,
-          "race_code": "GBR",
-          "race_name": "Pirelli British Grand Prix",
-          "played": true,
-          "points": 23,
-          "display_value": "23"
-        },
-        {
-          "round": 12,
-          "race_code": "BEL",
-          "race_name": "Moët & Chandon Belgian Grand Prix",
-          "played": true,
-          "points": 0,
-          "display_value": "-"
-        },
-        {
-          "round": 13,
-          "race_code": "HUN",
-          "race_name": "AWS Hungarian Grand Prix",
-          "played": true,
-          "points": 6,
-          "display_value": "6"
-        },
-        {
-          "round": 14,
-          "race_code": "NLD",
-          "race_name": "Heineken Dutch Grand Prix",
-          "played": true,
-          "points": 23,
-          "display_value": "23"
-        },
-        {
-          "round": 15,
-          "race_code": "ITA",
-          "race_name": "Pirelli Italian Grand Prix",
-          "played": true,
-          "points": 18,
-          "display_value": "18"
-        },
-        {
-          "round": 16,
-          "race_code": "ESP",
-          "race_name": "Tag Heuer Spanish Grand Prix",
-          "played": true,
-          "points": 10,
-          "display_value": "10"
-        },
-        {
-          "round": 17,
-          "race_code": "AZE",
-          "race_name": "Qatar Airways Azerbaijan Grand Prix",
-          "played": true,
-          "points": 25,
-          "display_value": "25"
-        },
-        {
-          "round": 18,
-          "race_code": "MYS",
-          "race_name": "Gulf Air Bahrain Grand Prix in Malaysia",
-          "played": true,
-          "points": 0,
-          "display_value": "-"
-        },
-        {
-          "round": 19,
-          "race_code": "SGP",
-          "race_name": "Singapore Airlines Singapore Grand Prix",
-          "played": true,
-          "points": 2,
-          "display_value": "2"
-        },
-        {
-          "round": 20,
-          "race_code": "USA",
-          "race_name": "MSC Cruises United States Grand Prix",
-          "played": true,
-          "points": 4,
-          "display_value": "4"
-        },
-        {
-          "round": 21,
-          "race_code": "MEX",
-          "race_name": "Mexico City Grand Prix",
-          "played": true,
-          "points": 8,
-          "display_value": "8"
-        },
-        {
-          "round": 22,
-          "race_code": "BRA",
-          "race_name": "MSC Cruises São Paulo Grand Prix",
-          "played": true,
-          "points": 12,
-          "display_value": "12"
-        },
-        {
-          "round": 23,
-          "race_code": "LAS",
-          "race_name": "Heineken Las Vegas Grand Prix",
-          "played": true,
-          "points": 2,
-          "display_value": "2"
-        },
-        {
-          "round": 24,
-          "race_code": "QAT",
-          "race_name": "Qatar Airways Qatar Grand Prix",
-          "played": false,
-          "points": 0,
-          "display_value": ""
         },
         {
           "round": 25,
@@ -862,7 +862,7 @@
       "code": "NOR",
       "team_name": "McLaren",
       "nationality": "Britain",
-      "points": 264,
+      "points": 274,
       "races": [
         {
           "round": 1,
@@ -1052,9 +1052,9 @@
           "round": 24,
           "race_code": "QAT",
           "race_name": "Qatar Airways Qatar Grand Prix",
-          "played": false,
-          "points": 0,
-          "display_value": ""
+          "played": true,
+          "points": 10,
+          "display_value": "10"
         },
         {
           "round": 25,
@@ -1075,7 +1075,7 @@
       "code": "LEC",
       "team_name": "Ferrari",
       "nationality": "Monaco",
-      "points": 250,
+      "points": 256,
       "races": [
         {
           "round": 1,
@@ -1265,9 +1265,9 @@
           "round": 24,
           "race_code": "QAT",
           "race_name": "Qatar Airways Qatar Grand Prix",
-          "played": false,
-          "points": 0,
-          "display_value": ""
+          "played": true,
+          "points": 6,
+          "display_value": "6"
         },
         {
           "round": 25,
@@ -1288,7 +1288,7 @@
       "code": "PIA",
       "team_name": "McLaren",
       "nationality": "Australia",
-      "points": 167,
+      "points": 182,
       "races": [
         {
           "round": 1,
@@ -1478,9 +1478,9 @@
           "round": 24,
           "race_code": "QAT",
           "race_name": "Qatar Airways Qatar Grand Prix",
-          "played": false,
-          "points": 0,
-          "display_value": ""
+          "played": true,
+          "points": 15,
+          "display_value": "15"
         },
         {
           "round": 25,
@@ -1501,7 +1501,7 @@
       "code": "HAD",
       "team_name": "Red Bull Racing",
       "nationality": "France",
-      "points": 122,
+      "points": 126,
       "races": [
         {
           "round": 1,
@@ -1691,9 +1691,9 @@
           "round": 24,
           "race_code": "QAT",
           "race_name": "Qatar Airways Qatar Grand Prix",
-          "played": false,
-          "points": 0,
-          "display_value": ""
+          "played": true,
+          "points": 4,
+          "display_value": "4"
         },
         {
           "round": 25,
@@ -1714,7 +1714,7 @@
       "code": "LAW",
       "team_name": "Racing Bulls",
       "nationality": "New Zealand",
-      "points": 89,
+      "points": 91,
       "races": [
         {
           "round": 1,
@@ -1904,9 +1904,9 @@
           "round": 24,
           "race_code": "QAT",
           "race_name": "Qatar Airways Qatar Grand Prix",
-          "played": false,
-          "points": 0,
-          "display_value": ""
+          "played": true,
+          "points": 2,
+          "display_value": "2"
         },
         {
           "round": 25,
@@ -2117,9 +2117,9 @@
           "round": 24,
           "race_code": "QAT",
           "race_name": "Qatar Airways Qatar Grand Prix",
-          "played": false,
+          "played": true,
           "points": 0,
-          "display_value": ""
+          "display_value": "-"
         },
         {
           "round": 25,
@@ -2330,9 +2330,9 @@
           "round": 24,
           "race_code": "QAT",
           "race_name": "Qatar Airways Qatar Grand Prix",
-          "played": false,
+          "played": true,
           "points": 0,
-          "display_value": ""
+          "display_value": "-"
         },
         {
           "round": 25,
@@ -2543,9 +2543,9 @@
           "round": 24,
           "race_code": "QAT",
           "race_name": "Qatar Airways Qatar Grand Prix",
-          "played": false,
+          "played": true,
           "points": 0,
-          "display_value": ""
+          "display_value": "-"
         },
         {
           "round": 25,
@@ -2756,9 +2756,9 @@
           "round": 24,
           "race_code": "QAT",
           "race_name": "Qatar Airways Qatar Grand Prix",
-          "played": false,
+          "played": true,
           "points": 0,
-          "display_value": ""
+          "display_value": "-"
         },
         {
           "round": 25,
@@ -2779,7 +2779,7 @@
       "code": "BOR",
       "team_name": "Audi",
       "nationality": "Brazil",
-      "points": 14,
+      "points": 15,
       "races": [
         {
           "round": 1,
@@ -2969,9 +2969,9 @@
           "round": 24,
           "race_code": "QAT",
           "race_name": "Qatar Airways Qatar Grand Prix",
-          "played": false,
-          "points": 0,
-          "display_value": ""
+          "played": true,
+          "points": 1,
+          "display_value": "1"
         },
         {
           "round": 25,
@@ -3182,9 +3182,9 @@
           "round": 24,
           "race_code": "QAT",
           "race_name": "Qatar Airways Qatar Grand Prix",
-          "played": false,
+          "played": true,
           "points": 0,
-          "display_value": ""
+          "display_value": "-"
         },
         {
           "round": 25,
@@ -3395,9 +3395,9 @@
           "round": 24,
           "race_code": "QAT",
           "race_name": "Qatar Airways Qatar Grand Prix",
-          "played": false,
+          "played": true,
           "points": 0,
-          "display_value": ""
+          "display_value": "-"
         },
         {
           "round": 25,
@@ -3821,9 +3821,9 @@
           "round": 24,
           "race_code": "QAT",
           "race_name": "Qatar Airways Qatar Grand Prix",
-          "played": false,
+          "played": true,
           "points": 0,
-          "display_value": ""
+          "display_value": "-"
         },
         {
           "round": 25,
@@ -4034,9 +4034,9 @@
           "round": 24,
           "race_code": "QAT",
           "race_name": "Qatar Airways Qatar Grand Prix",
-          "played": false,
+          "played": true,
           "points": 0,
-          "display_value": ""
+          "display_value": "-"
         },
         {
           "round": 25,
@@ -4673,9 +4673,9 @@
           "round": 24,
           "race_code": "QAT",
           "race_name": "Qatar Airways Qatar Grand Prix",
-          "played": false,
+          "played": true,
           "points": 0,
-          "display_value": ""
+          "display_value": "-"
         },
         {
           "round": 25,
@@ -4886,9 +4886,9 @@
           "round": 24,
           "race_code": "QAT",
           "race_name": "Qatar Airways Qatar Grand Prix",
-          "played": false,
+          "played": true,
           "points": 0,
-          "display_value": ""
+          "display_value": "-"
         },
         {
           "round": 25,
@@ -5099,9 +5099,9 @@
           "round": 24,
           "race_code": "QAT",
           "race_name": "Qatar Airways Qatar Grand Prix",
-          "played": false,
+          "played": true,
           "points": 0,
-          "display_value": ""
+          "display_value": "-"
         },
         {
           "round": 25,
@@ -5312,9 +5312,9 @@
           "round": 24,
           "race_code": "QAT",
           "race_name": "Qatar Airways Qatar Grand Prix",
-          "played": false,
+          "played": true,
           "points": 0,
-          "display_value": ""
+          "display_value": "-"
         },
         {
           "round": 25,
@@ -5332,7 +5332,7 @@
       "rank": 1,
       "team_id": "mercedes",
       "team_name": "Mercedes",
-      "points": 666,
+      "points": 709,
       "races": [
         {
           "round": 1,
@@ -5522,9 +5522,9 @@
           "round": 24,
           "race_code": "QAT",
           "race_name": "Qatar Airways Qatar Grand Prix",
-          "played": false,
-          "points": 0,
-          "display_value": ""
+          "played": true,
+          "points": 43,
+          "display_value": "43"
         },
         {
           "round": 25,
@@ -5540,7 +5540,7 @@
       "rank": 2,
       "team_id": "ferrari",
       "team_name": "Ferrari",
-      "points": 517,
+      "points": 531,
       "races": [
         {
           "round": 1,
@@ -5730,9 +5730,9 @@
           "round": 24,
           "race_code": "QAT",
           "race_name": "Qatar Airways Qatar Grand Prix",
-          "played": false,
-          "points": 0,
-          "display_value": ""
+          "played": true,
+          "points": 14,
+          "display_value": "14"
         },
         {
           "round": 25,
@@ -5748,7 +5748,7 @@
       "rank": 3,
       "team_id": "redbullracing",
       "team_name": "Red Bull Racing",
-      "points": 440,
+      "points": 456,
       "races": [
         {
           "round": 1,
@@ -5938,9 +5938,9 @@
           "round": 24,
           "race_code": "QAT",
           "race_name": "Qatar Airways Qatar Grand Prix",
-          "played": false,
-          "points": 0,
-          "display_value": ""
+          "played": true,
+          "points": 16,
+          "display_value": "16"
         },
         {
           "round": 25,
@@ -5956,7 +5956,7 @@
       "rank": 4,
       "team_id": "mclaren",
       "team_name": "McLaren",
-      "points": 431,
+      "points": 456,
       "races": [
         {
           "round": 1,
@@ -6146,9 +6146,9 @@
           "round": 24,
           "race_code": "QAT",
           "race_name": "Qatar Airways Qatar Grand Prix",
-          "played": false,
-          "points": 0,
-          "display_value": ""
+          "played": true,
+          "points": 25,
+          "display_value": "25"
         },
         {
           "round": 25,
@@ -6164,7 +6164,7 @@
       "rank": 5,
       "team_id": "racingbulls",
       "team_name": "Racing Bulls",
-      "points": 114,
+      "points": 116,
       "races": [
         {
           "round": 1,
@@ -6354,9 +6354,9 @@
           "round": 24,
           "race_code": "QAT",
           "race_name": "Qatar Airways Qatar Grand Prix",
-          "played": false,
-          "points": 0,
-          "display_value": ""
+          "played": true,
+          "points": 2,
+          "display_value": "2"
         },
         {
           "round": 25,
@@ -6562,9 +6562,9 @@
           "round": 24,
           "race_code": "QAT",
           "race_name": "Qatar Airways Qatar Grand Prix",
-          "played": false,
+          "played": true,
           "points": 0,
-          "display_value": ""
+          "display_value": "-"
         },
         {
           "round": 25,
@@ -6770,9 +6770,9 @@
           "round": 24,
           "race_code": "QAT",
           "race_name": "Qatar Airways Qatar Grand Prix",
-          "played": false,
+          "played": true,
           "points": 0,
-          "display_value": ""
+          "display_value": "-"
         },
         {
           "round": 25,
@@ -6788,7 +6788,7 @@
       "rank": 8,
       "team_id": "audi",
       "team_name": "Audi",
-      "points": 28,
+      "points": 29,
       "races": [
         {
           "round": 1,
@@ -6978,9 +6978,9 @@
           "round": 24,
           "race_code": "QAT",
           "race_name": "Qatar Airways Qatar Grand Prix",
-          "played": false,
-          "points": 0,
-          "display_value": ""
+          "played": true,
+          "points": 1,
+          "display_value": "1"
         },
         {
           "round": 25,
@@ -7186,9 +7186,9 @@
           "round": 24,
           "race_code": "QAT",
           "race_name": "Qatar Airways Qatar Grand Prix",
-          "played": false,
+          "played": true,
           "points": 0,
-          "display_value": ""
+          "display_value": "-"
         },
         {
           "round": 25,
@@ -7394,9 +7394,9 @@
           "round": 24,
           "race_code": "QAT",
           "race_name": "Qatar Airways Qatar Grand Prix",
-          "played": false,
+          "played": true,
           "points": 0,
-          "display_value": ""
+          "display_value": "-"
         },
         {
           "round": 25,
@@ -7602,9 +7602,9 @@
           "round": 24,
           "race_code": "QAT",
           "race_name": "Qatar Airways Qatar Grand Prix",
-          "played": false,
+          "played": true,
           "points": 0,
-          "display_value": ""
+          "display_value": "-"
         },
         {
           "round": 25,
