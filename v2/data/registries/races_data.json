@@ -530,7 +530,7 @@
         "gpName": "AWS Hungarian GP"
       },
       "winner": {
-        "drivernumber": 4,
+        "drivernumber": 1,
         "fullName": "Lando Norris",
         "teamWinner": "McLaren Formula 1 Team"
       }
@@ -578,7 +578,7 @@
         "gpName": "Heineken Dutch GP"
       },
       "winner": {
-        "drivernumber": 4,
+        "drivernumber": 1,
         "fullName": "Lando Norris",
         "teamWinner": "McLaren Formula 1 Team"
       }
@@ -777,7 +777,7 @@
     },
     {
       "raceId": "singapore_2026",
-      "raceName": "Formula 1 Singapore Airlines Singapore Grand Prix 2026",
+      "raceName": "Formula 1 Singapore Airlanes Singapore Grand Prix 2026",
       "round": 17,
       "laps": 62,
       "schedule": {
@@ -791,7 +791,7 @@
         },
         "fp1": {
           "date": "2026-10-09",
-          "time": "08:30:00Z"
+          "time": "09:30:00Z"
         },
         "sprintQualy": {
           "date": "2026-10-09",
@@ -799,7 +799,7 @@
         },
         "sprintRace": {
           "date": "2026-10-10",
-          "time": "09:00:00Z"
+          "time": "09:30:00Z"
         }
       },
       "circuit": {
@@ -807,17 +807,21 @@
         "circuitName": "Marina Bay Street Circuit",
         "country": "Singapore",
         "city": "Singapore",
-        "circuitLength": "4.927km",
-        "lapRecord": "1:33.808",
+        "circuitLength": "4940km",
+        "lapRecord": "1:35:867",
         "firstParticipationYear": 2008,
         "corners": 19,
         "fastestLapDriverId": "hamilton",
-        "fastestLapTeamId": "ferrari",
-        "fastestLapYear": 2025,
+        "fastestLapTeamId": "mercedes",
+        "fastestLapYear": 2023,
         "trackImage": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026tracksingaporedetailed.webp",
         "gpName": "Singapore Airlines Singapore GP"
       },
-      "winner": null
+      "winner": {
+        "drivernumber": 3,
+        "fullName": "Max Verstappen",
+        "teamWinner": "Red Bull Racing"
+      }
     },
     {
       "raceId": "united_states_2026",
@@ -861,7 +865,11 @@
         "trackImage": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026trackaustindetailed.webp",
         "gpName": "MSC Cruises United States GP"
       },
-      "winner": null
+      "winner": {
+        "drivernumber": 12,
+        "fullName": "Andrea Kimi Antonelli",
+        "teamWinner": "Mercedes Formula 1 Team"
+      }
     },
     {
       "raceId": "mexican_2026",
@@ -905,7 +913,11 @@
         "trackImage": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026trackmexicocitydetailed.webp",
         "gpName": "Mexico City GP"
       },
-      "winner": null
+      "winner": {
+        "drivernumber": 3,
+        "fullName": "Max Verstappen",
+        "teamWinner": "Red Bull Racing"
+      }
     },
     {
       "raceId": "brazilian_2026",
@@ -949,7 +961,11 @@
         "trackImage": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026trackinterlagosdetailed.webp",
         "gpName": "MSC Cruises São Paulo GP"
       },
-      "winner": null
+      "winner": {
+        "drivernumber": 1,
+        "fullName": "Lando Norris",
+        "teamWinner": "McLaren Formula 1 Team"
+      }
     },
     {
       "raceId": "las_vegas_2026",
@@ -993,7 +1009,11 @@
         "trackImage": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026tracklasvegasdetailed.webp",
         "gpName": "Heineken Las Vegas GP"
       },
-      "winner": null
+      "winner": {
+        "drivernumber": 3,
+        "fullName": "Max Verstappen",
+        "teamWinner": "Red Bull Racing"
+      }
     },
     {
       "raceId": "qatar_2026",
@@ -1037,7 +1057,11 @@
         "trackImage": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026tracklusaildetailed.webp",
         "gpName": "Qatar Airways Qatar GP"
       },
-      "winner": null
+      "winner": {
+        "drivernumber": 12,
+        "fullName": "Andrea Kimi Antonelli",
+        "teamWinner": "Mercedes Formula 1 Team"
+      }
     },
     {
       "raceId": "abu_dhabi_2026",

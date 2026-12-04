@@ -1057,7 +1057,11 @@
         "trackImage": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026tracklusaildetailed.webp",
         "gpName": "Qatar Airways Qatar GP"
       },
-      "winner": null
+      "winner": {
+        "drivernumber": 12,
+        "fullName": "Kimi Antonelli",
+        "teamWinner": "Mercedes"
+      }
     },
     {
       "raceId": "abu_dhabi_2026",

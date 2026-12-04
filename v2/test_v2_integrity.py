@@ -110,8 +110,8 @@ def run_integrity_tests():
         assert len(sessions["race"]) > 0, "Race results empty!"
         print("  [PASS] 6. results/latest.json integrity verified (Weekend sessions intact)")
 
-    # 7. Test Concluded Rounds (Round 1 to Round 21)
-    for r_num in range(1, 22):
+    # 7. Test Concluded Rounds (Round 1 to Round 22)
+    for r_num in range(1, 23):
         r_path = os.path.join(OUTPUT_DIR, "results", f"round_{r_num}.json")
         assert os.path.exists(r_path), f"results/round_{r_num}.json is missing!"
         r_data = json.load(open(r_path, encoding="utf-8"))
@@ -128,7 +128,7 @@ def run_integrity_tests():
         assert len(r_data["sessions"]["qualifying"]) > 0, f"Qualifying results empty in {r_path}!"
         if r_data.get("has_sprint"):
             assert len(r_data["sessions"]["sprint_race"]) > 0, f"Sprint race empty in sprint weekend {r_path}!"
-    print("  [PASS] 7. All historical rounds 1 to 21 verified (Qualy, Sprint, Race, integer points & canonical schema intact)")
+    print("  [PASS] 7. All historical rounds 1 to 22 verified (Qualy, Sprint, Race, integer points & canonical schema intact)")
 
     # 8. Test Round 17 (Singapore Sprint Weekend)
     r17_results_path = os.path.join(OUTPUT_DIR, "results", "round_17.json")

@@ -834,7 +834,7 @@
         "surname": "Norris",
         "country": "Great Britain",
         "birthday": "13/11/1999",
-        "number": 4,
+        "number": 1,
         "shortName": "NOR",
         "url": "https://en.wikipedia.org/wiki/Lando_Norris"
       },
@@ -910,7 +910,7 @@
         "surname": "Norris",
         "country": "Great Britain",
         "birthday": "13/11/1999",
-        "number": 4,
+        "number": 1,
         "shortName": "NOR",
         "url": "https://en.wikipedia.org/wiki/Lando_Norris"
       },
@@ -1199,7 +1199,7 @@
         "circuitName": "Sepang International Circuit",
         "country": "Malaysia",
         "city": "Kuala Lumpur",
-        "circuitLength": "nullkm",
+        "circuitLength": null,
         "lapRecord": null,
         "firstParticipationYear": null,
         "corners": null,
@@ -1214,7 +1214,7 @@
         "surname": "Verstappen",
         "country": "Netherlands",
         "birthday": "1997-09-30",
-        "number": 33,
+        "number": 3,
         "shortName": "VER",
         "url": "https://en.wikipedia.org/wiki/Max_Verstappen"
       },
@@ -1290,7 +1290,7 @@
         "surname": "Verstappen",
         "country": "Netherlands",
         "birthday": "1997-09-30",
-        "number": 33,
+        "number": 3,
         "shortName": "VER",
         "url": "https://en.wikipedia.org/wiki/Max_Verstappen"
       },
@@ -1342,9 +1342,9 @@
       "round": 18,
       "url": "https://en.wikipedia.org/wiki/2026_United_States_Grand_Prix",
       "fast_lap": {
-        "fast_lap": null,
-        "fast_lap_driver_id": null,
-        "fast_lap_team_id": null
+        "fast_lap": "1:37.976",
+        "fast_lap_driver_id": "leclerc",
+        "fast_lap_team_id": "ferrari"
       },
       "circuit": {
         "circuitId": "austin",
@@ -1360,8 +1360,25 @@
         "fastestLapYear": 2019,
         "url": "https://en.wikipedia.org/wiki/Circuit_of_the_Americas"
       },
-      "winner": null,
-      "teamWinner": null
+      "winner": {
+        "driverId": "antonelli",
+        "name": "Andrea",
+        "surname": "Kimi Antonelli",
+        "country": "Italy",
+        "birthday": "2006-08-25",
+        "number": 12,
+        "shortName": "ANT",
+        "url": "https://en.wikipedia.org/wiki/Andrea_Kimi_Antonelli"
+      },
+      "teamWinner": {
+        "teamId": "mercedes",
+        "teamName": "Mercedes Formula 1 Team",
+        "country": "Germany",
+        "firstAppearance": 1954,
+        "constructorsChampionships": 8,
+        "driversChampionships": 9,
+        "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_in_Formula_One"
+      }
     },
     {
       "raceId": "mexican_2026",
@@ -1401,9 +1418,9 @@
       "round": 19,
       "url": "https://en.wikipedia.org/wiki/2026_Mexican_Grand_Prix",
       "fast_lap": {
-        "fast_lap": null,
-        "fast_lap_driver_id": null,
-        "fast_lap_team_id": null
+        "fast_lap": "1:19.268",
+        "fast_lap_driver_id": "hamilton",
+        "fast_lap_team_id": "ferrari"
       },
       "circuit": {
         "circuitId": "hermanos_rodriguez",
@@ -1419,8 +1436,25 @@
         "fastestLapYear": 2021,
         "url": "https://en.wikipedia.org/wiki/Aut%C3%B3dromo_Hermanos_Rodr%C3%ADguez"
       },
-      "winner": null,
-      "teamWinner": null
+      "winner": {
+        "driverId": "max_verstappen",
+        "name": "Max",
+        "surname": "Verstappen",
+        "country": "Netherlands",
+        "birthday": "1997-09-30",
+        "number": 3,
+        "shortName": "VER",
+        "url": "https://en.wikipedia.org/wiki/Max_Verstappen"
+      },
+      "teamWinner": {
+        "teamId": "red_bull",
+        "teamName": "Red Bull Racing",
+        "country": "Austria",
+        "firstAppearance": 2005,
+        "constructorsChampionships": 6,
+        "driversChampionships": 8,
+        "url": "https://en.wikipedia.org/wiki/Red_Bull_Racing"
+      }
     },
     {
       "raceId": "brazilian_2026",
@@ -1460,9 +1494,9 @@
       "round": 20,
       "url": "https://en.wikipedia.org/wiki/2026_Brazilian_Grand_Prix",
       "fast_lap": {
-        "fast_lap": null,
-        "fast_lap_driver_id": null,
-        "fast_lap_team_id": null
+        "fast_lap": "1:12.689",
+        "fast_lap_driver_id": "antonelli",
+        "fast_lap_team_id": "mercedes"
       },
       "circuit": {
         "circuitId": "interlagos",
@@ -1478,8 +1512,25 @@
         "fastestLapYear": 2018,
         "url": "https://en.wikipedia.org/wiki/Interlagos_Circuit"
       },
-      "winner": null,
-      "teamWinner": null
+      "winner": {
+        "driverId": "norris",
+        "name": "Lando",
+        "surname": "Norris",
+        "country": "Great Britain",
+        "birthday": "13/11/1999",
+        "number": 1,
+        "shortName": "NOR",
+        "url": "https://en.wikipedia.org/wiki/Lando_Norris"
+      },
+      "teamWinner": {
+        "teamId": "mclaren",
+        "teamName": "McLaren Formula 1 Team",
+        "country": "Great Britain",
+        "firstAppearance": 1966,
+        "constructorsChampionships": 10,
+        "driversChampionships": 13,
+        "url": "https://en.wikipedia.org/wiki/McLaren"
+      }
     },
     {
       "raceId": "las_vegas_2026",
@@ -1519,9 +1570,9 @@
       "round": 21,
       "url": "https://en.wikipedia.org/wiki/2026_Las_Vegas_Grand_Prix",
       "fast_lap": {
-        "fast_lap": null,
-        "fast_lap_driver_id": null,
-        "fast_lap_team_id": null
+        "fast_lap": "1:35.591",
+        "fast_lap_driver_id": "lawson",
+        "fast_lap_team_id": "rb"
       },
       "circuit": {
         "circuitId": "vegas",
@@ -1537,8 +1588,25 @@
         "fastestLapYear": 2023,
         "url": "https://en.wikipedia.org/wiki/Las_Vegas_Strip_Circuit"
       },
-      "winner": null,
-      "teamWinner": null
+      "winner": {
+        "driverId": "max_verstappen",
+        "name": "Max",
+        "surname": "Verstappen",
+        "country": "Netherlands",
+        "birthday": "1997-09-30",
+        "number": 3,
+        "shortName": "VER",
+        "url": "https://en.wikipedia.org/wiki/Max_Verstappen"
+      },
+      "teamWinner": {
+        "teamId": "red_bull",
+        "teamName": "Red Bull Racing",
+        "country": "Austria",
+        "firstAppearance": 2005,
+        "constructorsChampionships": 6,
+        "driversChampionships": 8,
+        "url": "https://en.wikipedia.org/wiki/Red_Bull_Racing"
+      }
     },
     {
       "raceId": "qatar_2026",
@@ -1578,9 +1646,9 @@
       "round": 22,
       "url": "https://en.wikipedia.org/wiki/2026_Qatar_Grand_Prix",
       "fast_lap": {
-        "fast_lap": null,
-        "fast_lap_driver_id": null,
-        "fast_lap_team_id": null
+        "fast_lap": "1:25.407",
+        "fast_lap_driver_id": "antonelli",
+        "fast_lap_team_id": "mercedes"
       },
       "circuit": {
         "circuitId": "lusail",
@@ -1596,8 +1664,25 @@
         "fastestLapYear": 2023,
         "url": "https://en.wikipedia.org/wiki/Lusail_International_Circuit"
       },
-      "winner": null,
-      "teamWinner": null
+      "winner": {
+        "driverId": "antonelli",
+        "name": "Andrea",
+        "surname": "Kimi Antonelli",
+        "country": "Italy",
+        "birthday": "2006-08-25",
+        "number": 12,
+        "shortName": "ANT",
+        "url": "https://en.wikipedia.org/wiki/Andrea_Kimi_Antonelli"
+      },
+      "teamWinner": {
+        "teamId": "mercedes",
+        "teamName": "Mercedes Formula 1 Team",
+        "country": "Germany",
+        "firstAppearance": 1954,
+        "constructorsChampionships": 8,
+        "driversChampionships": 9,
+        "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_in_Formula_One"
+      }
     },
     {
       "raceId": "abu_dhabi_2026",

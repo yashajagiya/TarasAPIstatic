@@ -15,8 +15,8 @@
         "logo": ""
       },
       "points": {
-        "value": 666,
-        "displayValue": "666"
+        "value": 709,
+        "displayValue": "709"
       },
       "races": [
         {
@@ -183,9 +183,9 @@
         {
           "name": "QAT",
           "displayName": "Qatar Airways Qatar Grand Prix",
-          "played": false,
-          "value": 0,
-          "displayValue": ""
+          "played": true,
+          "value": 43,
+          "displayValue": "43"
         },
         {
           "name": "UAE",
@@ -209,8 +209,8 @@
         "logo": ""
       },
       "points": {
-        "value": 517,
-        "displayValue": "517"
+        "value": 531,
+        "displayValue": "531"
       },
       "races": [
         {
@@ -377,9 +377,9 @@
         {
           "name": "QAT",
           "displayName": "Qatar Airways Qatar Grand Prix",
-          "played": false,
-          "value": 0,
-          "displayValue": ""
+          "played": true,
+          "value": 14,
+          "displayValue": "14"
         },
         {
           "name": "UAE",
@@ -403,8 +403,8 @@
         "logo": ""
       },
       "points": {
-        "value": 440,
-        "displayValue": "440"
+        "value": 456,
+        "displayValue": "456"
       },
       "races": [
         {
@@ -571,9 +571,9 @@
         {
           "name": "QAT",
           "displayName": "Qatar Airways Qatar Grand Prix",
-          "played": false,
-          "value": 0,
-          "displayValue": ""
+          "played": true,
+          "value": 16,
+          "displayValue": "16"
         },
         {
           "name": "UAE",
@@ -597,8 +597,8 @@
         "logo": ""
       },
       "points": {
-        "value": 431,
-        "displayValue": "431"
+        "value": 456,
+        "displayValue": "456"
       },
       "races": [
         {
@@ -765,9 +765,9 @@
         {
           "name": "QAT",
           "displayName": "Qatar Airways Qatar Grand Prix",
-          "played": false,
-          "value": 0,
-          "displayValue": ""
+          "played": true,
+          "value": 25,
+          "displayValue": "25"
         },
         {
           "name": "UAE",
@@ -791,8 +791,8 @@
         "logo": ""
       },
       "points": {
-        "value": 114,
-        "displayValue": "114"
+        "value": 116,
+        "displayValue": "116"
       },
       "races": [
         {
@@ -959,9 +959,9 @@
         {
           "name": "QAT",
           "displayName": "Qatar Airways Qatar Grand Prix",
-          "played": false,
-          "value": 0,
-          "displayValue": ""
+          "played": true,
+          "value": 2,
+          "displayValue": "2"
         },
         {
           "name": "UAE",
@@ -1153,9 +1153,9 @@
         {
           "name": "QAT",
           "displayName": "Qatar Airways Qatar Grand Prix",
-          "played": false,
+          "played": true,
           "value": 0,
-          "displayValue": ""
+          "displayValue": "-"
         },
         {
           "name": "UAE",
@@ -1347,9 +1347,9 @@
         {
           "name": "QAT",
           "displayName": "Qatar Airways Qatar Grand Prix",
-          "played": false,
+          "played": true,
           "value": 0,
-          "displayValue": ""
+          "displayValue": "-"
         },
         {
           "name": "UAE",
@@ -1373,8 +1373,8 @@
         "logo": ""
       },
       "points": {
-        "value": 28,
-        "displayValue": "28"
+        "value": 29,
+        "displayValue": "29"
       },
       "races": [
         {
@@ -1541,9 +1541,9 @@
         {
           "name": "QAT",
           "displayName": "Qatar Airways Qatar Grand Prix",
-          "played": false,
-          "value": 0,
-          "displayValue": ""
+          "played": true,
+          "value": 1,
+          "displayValue": "1"
         },
         {
           "name": "UAE",
@@ -1735,9 +1735,9 @@
         {
           "name": "QAT",
           "displayName": "Qatar Airways Qatar Grand Prix",
-          "played": false,
+          "played": true,
           "value": 0,
-          "displayValue": ""
+          "displayValue": "-"
         },
         {
           "name": "UAE",
@@ -1929,9 +1929,9 @@
         {
           "name": "QAT",
           "displayName": "Qatar Airways Qatar Grand Prix",
-          "played": false,
+          "played": true,
           "value": 0,
-          "displayValue": ""
+          "displayValue": "-"
         },
         {
           "name": "UAE",
@@ -2123,9 +2123,9 @@
         {
           "name": "QAT",
           "displayName": "Qatar Airways Qatar Grand Prix",
-          "played": false,
+          "played": true,
           "value": 0,
-          "displayValue": ""
+          "displayValue": "-"
         },
         {
           "name": "UAE",

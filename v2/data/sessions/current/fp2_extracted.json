@@ -1,189 +1,189 @@
 {
-    "country": "Las vegas",
+    "country": "Qatar",
     "session": "PRACTICE 2",
-    "raceName": "FORMULA 1 HEINEKEN LAS VEGAS GRAND PRIX 2026 - PRACTICE_2",
-    "date": "2026-11-20",
-    "circuitName": "Las Vegas Strip Circuit",
-    "circuitId": "vegas",
+    "raceName": "FORMULA 1 QATAR AIRWAYS QATAR GRAND PRIX 2026 - PRACTICE_2",
+    "date": "27 - 29 Nov 2026",
+    "circuitName": "Lusail International Circuit",
+    "circuitId": "lusail",
     "results": [
         {
             "position": 1,
-            "driver_number": 63,
-            "driver_name": "George Russell",
-            "team": "Mercedes",
-            "driver_code": "RUS",
-            "time_or_gap": "1:47.272",
-            "laps": 23
-        },
-        {
-            "position": 2,
-            "driver_number": 10,
-            "driver_name": "Pierre Gasly",
-            "team": "Alpine",
-            "driver_code": "GAS",
-            "time_or_gap": "+0.071s",
-            "laps": 16
-        },
-        {
-            "position": 3,
-            "driver_number": 16,
-            "driver_name": "Charles Leclerc",
-            "team": "Ferrari",
-            "driver_code": "LEC",
-            "time_or_gap": "+0.333s",
-            "laps": 28
-        },
-        {
-            "position": 4,
-            "driver_number": 6,
-            "driver_name": "Isack Hadjar",
-            "team": "Red Bull Racing",
-            "driver_code": "HAD",
-            "time_or_gap": "+1.135s",
-            "laps": 20
-        },
-        {
-            "position": 5,
-            "driver_number": 81,
-            "driver_name": "Oscar Piastri",
-            "team": "McLaren",
-            "driver_code": "PIA",
-            "time_or_gap": "+1.181s",
-            "laps": 24
-        },
-        {
-            "position": 6,
-            "driver_number": 44,
-            "driver_name": "Lewis Hamilton",
-            "team": "Ferrari",
-            "driver_code": "HAM",
-            "time_or_gap": "+1.211s",
-            "laps": 26
-        },
-        {
-            "position": 7,
-            "driver_number": 1,
-            "driver_name": "Lando Norris",
-            "team": "McLaren",
-            "driver_code": "NOR",
-            "time_or_gap": "+1.565s",
-            "laps": 22
-        },
-        {
-            "position": 8,
             "driver_number": 12,
             "driver_name": "Kimi Antonelli",
             "team": "Mercedes",
             "driver_code": "ANT",
-            "time_or_gap": "+1.771s",
-            "laps": 23
+            "time_or_gap": "1:23.077",
+            "laps": 31
         },
         {
-            "position": 9,
-            "driver_number": 43,
-            "driver_name": "Franco Colapinto",
-            "team": "Alpine",
-            "driver_code": "COL",
-            "time_or_gap": "+1.957s",
-            "laps": 15
+            "position": 2,
+            "driver_number": 63,
+            "driver_name": "George Russell",
+            "team": "Mercedes",
+            "driver_code": "RUS",
+            "time_or_gap": "+0.127s",
+            "laps": 33
         },
         {
-            "position": 10,
-            "driver_number": 14,
-            "driver_name": "Fernando Alonso",
-            "team": "Aston Martin",
-            "driver_code": "ALO",
-            "time_or_gap": "+1.959s",
-            "laps": 21
+            "position": 3,
+            "driver_number": 1,
+            "driver_name": "Lando Norris",
+            "team": "McLaren",
+            "driver_code": "NOR",
+            "time_or_gap": "+0.445s",
+            "laps": 31
         },
         {
-            "position": 11,
-            "driver_number": 18,
-            "driver_name": "Lance Stroll",
-            "team": "Aston Martin",
-            "driver_code": "STR",
-            "time_or_gap": "+2.510s",
-            "laps": 23
+            "position": 4,
+            "driver_number": 81,
+            "driver_name": "Oscar Piastri",
+            "team": "McLaren",
+            "driver_code": "PIA",
+            "time_or_gap": "+0.472s",
+            "laps": 32
         },
         {
-            "position": 12,
-            "driver_number": 23,
-            "driver_name": "Alexander Albon",
-            "team": "Williams",
-            "driver_code": "ALB",
-            "time_or_gap": "+2.557s",
-            "laps": 23
-        },
-        {
-            "position": 13,
+            "position": 5,
             "driver_number": 3,
             "driver_name": "Max Verstappen",
             "team": "Red Bull Racing",
             "driver_code": "VER",
-            "time_or_gap": "+2.869s",
-            "laps": 9
+            "time_or_gap": "+0.499s",
+            "laps": 31
         },
         {
-            "position": 14,
-            "driver_number": 11,
-            "driver_name": "Sergio Perez",
-            "team": "Cadillac",
-            "driver_code": "PER",
-            "time_or_gap": "+3.159s",
-            "laps": 17
+            "position": 6,
+            "driver_number": 6,
+            "driver_name": "Isack Hadjar",
+            "team": "Red Bull Racing",
+            "driver_code": "HAD",
+            "time_or_gap": "+0.506s",
+            "laps": 33
         },
         {
-            "position": 15,
-            "driver_number": 87,
-            "driver_name": "Oliver Bearman",
-            "team": "Haas F1 Team",
-            "driver_code": "BEA",
-            "time_or_gap": "+3.427s",
+            "position": 7,
+            "driver_number": 16,
+            "driver_name": "Charles Leclerc",
+            "team": "Ferrari",
+            "driver_code": "LEC",
+            "time_or_gap": "+1.022s",
             "laps": 22
         },
         {
-            "position": 16,
+            "position": 8,
+            "driver_number": 44,
+            "driver_name": "Lewis Hamilton",
+            "team": "Ferrari",
+            "driver_code": "HAM",
+            "time_or_gap": "+1.139s",
+            "laps": 24
+        },
+        {
+            "position": 9,
             "driver_number": 30,
             "driver_name": "Liam Lawson",
             "team": "Racing Bulls",
             "driver_code": "LAW",
-            "time_or_gap": "+3.737s",
-            "laps": 12
+            "time_or_gap": "+1.348s",
+            "laps": 32
         },
         {
-            "position": 17,
+            "position": 10,
             "driver_number": 41,
             "driver_name": "Arvid Lindblad",
             "team": "Racing Bulls",
             "driver_code": "LIN",
-            "time_or_gap": "+3.876s",
-            "laps": 13
+            "time_or_gap": "+1.470s",
+            "laps": 33
         },
         {
-            "position": 18,
-            "driver_number": 55,
-            "driver_name": "Carlos Sainz",
-            "team": "Williams",
-            "driver_code": "SAI",
-            "time_or_gap": "+4.299s",
-            "laps": 11
-        },
-        {
-            "position": 19,
-            "driver_number": 27,
-            "driver_name": "Nico Hulkenberg",
-            "team": "Audi",
-            "driver_code": "HUL",
-            "time_or_gap": "+4.535s",
-            "laps": 16
-        },
-        {
-            "position": 20,
+            "position": 11,
             "driver_number": 5,
             "driver_name": "Gabriel Bortoleto",
             "team": "Audi",
             "driver_code": "BOR",
-            "time_or_gap": "+5.053s",
+            "time_or_gap": "+1.537s",
+            "laps": 34
+        },
+        {
+            "position": 12,
+            "driver_number": 10,
+            "driver_name": "Pierre Gasly",
+            "team": "Alpine",
+            "driver_code": "GAS",
+            "time_or_gap": "+1.687s",
+            "laps": 14
+        },
+        {
+            "position": 13,
+            "driver_number": 27,
+            "driver_name": "Nico Hulkenberg",
+            "team": "Audi",
+            "driver_code": "HUL",
+            "time_or_gap": "+1.794s",
+            "laps": 25
+        },
+        {
+            "position": 14,
+            "driver_number": 23,
+            "driver_name": "Alexander Albon",
+            "team": "Williams",
+            "driver_code": "ALB",
+            "time_or_gap": "+2.199s",
+            "laps": 32
+        },
+        {
+            "position": 15,
+            "driver_number": 43,
+            "driver_name": "Franco Colapinto",
+            "team": "Alpine",
+            "driver_code": "COL",
+            "time_or_gap": "+2.656s",
+            "laps": 31
+        },
+        {
+            "position": 16,
+            "driver_number": 55,
+            "driver_name": "Carlos Sainz",
+            "team": "Williams",
+            "driver_code": "SAI",
+            "time_or_gap": "+2.762s",
+            "laps": 30
+        },
+        {
+            "position": 17,
+            "driver_number": 51,
+            "driver_name": "Rafael Camara",
+            "team": "Haas F1 Team",
+            "driver_code": "CAM",
+            "time_or_gap": "+2.885s",
+            "laps": 32
+        },
+        {
+            "position": 18,
+            "driver_number": 87,
+            "driver_name": "Oliver Bearman",
+            "team": "Haas F1 Team",
+            "driver_code": "BEA",
+            "time_or_gap": "+2.919s",
+            "laps": 34
+        },
+        {
+            "position": 19,
+            "driver_number": 14,
+            "driver_name": "Fernando Alonso",
+            "team": "Aston Martin",
+            "driver_code": "ALO",
+            "time_or_gap": "+2.969s",
+            "laps": 27
+        },
+        {
+            "position": 20,
+            "driver_number": 18,
+            "driver_name": "Lance Stroll",
+            "team": "Aston Martin",
+            "driver_code": "STR",
+            "time_or_gap": "+3.571s",
             "laps": 15
         },
         {
@@ -192,17 +192,17 @@
             "driver_name": "Valtteri Bottas",
             "team": "Cadillac",
             "driver_code": "BOT",
-            "time_or_gap": "+5.522s",
-            "laps": 14
+            "time_or_gap": "+4.317s",
+            "laps": 29
         },
         {
             "position": 22,
-            "driver_number": 51,
-            "driver_name": "Rafael Camara",
-            "team": "Haas F1 Team",
-            "driver_code": "CAM",
-            "time_or_gap": "+6.317s",
-            "laps": 20
+            "driver_number": 11,
+            "driver_name": "Sergio Perez",
+            "team": "Cadillac",
+            "driver_code": "PER",
+            "time_or_gap": "+4.434s",
+            "laps": 27
         }
     ]
 }

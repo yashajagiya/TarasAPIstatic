@@ -383,6 +383,9 @@ def load_all_known_sessions(repo_dir=None):
             if existing_has_race and not this_has_race:
                 # Existing has full Grand Prix race results; keep existing complete round
                 continue
+            if existing_has_race and len(existing.get("completed_sessions", [])) >= len(completed):
+                # Existing archive already has full race results and at least as many sessions; keep canonical archive
+                continue
             if len(existing.get("completed_sessions", [])) > len(completed):
                 # Existing has more sessions than this partial bucket; keep existing
                 continue

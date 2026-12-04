@@ -46,8 +46,8 @@
         "fastestLapDriverId": "leclerc",
         "fastestLapTeamId": "ferrari",
         "fastestLapYear": 2024,
-        "trackImage": null,
-        "gpName": null
+        "trackImage": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026trackmelbournedetailed.webp",
+        "gpName": "Qatar Airways Australian GP"
       },
       "winner": {
         "drivernumber": 63,
@@ -94,8 +94,8 @@
         "fastestLapDriverId": "michael_schumacher",
         "fastestLapTeamId": "ferrari",
         "fastestLapYear": 2004,
-        "trackImage": null,
-        "gpName": null
+        "trackImage": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026trackshanghaidetailed.webp",
+        "gpName": "Heineken Chinese GP"
       },
       "winner": {
         "drivernumber": 12,
@@ -142,8 +142,8 @@
         "fastestLapDriverId": "hamilton",
         "fastestLapTeamId": "mercedes",
         "fastestLapYear": 2019,
-        "trackImage": null,
-        "gpName": null
+        "trackImage": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026tracksuzukadetailed.webp",
+        "gpName": "Aramco Japanese GP"
       },
       "winner": {
         "drivernumber": 12,
@@ -190,8 +190,8 @@
         "fastestLapDriverId": "max_verstappen",
         "fastestLapTeamId": "red_bull",
         "fastestLapYear": 2023,
-        "trackImage": null,
-        "gpName": null
+        "trackImage": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026trackmiamidetailed.webp",
+        "gpName": "Crypto.com Miami GP"
       },
       "winner": {
         "drivernumber": 12,
@@ -238,8 +238,8 @@
         "fastestLapDriverId": "bottas",
         "fastestLapTeamId": "mercedes",
         "fastestLapYear": 2019,
-        "trackImage": null,
-        "gpName": null
+        "trackImage": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026trackmontrealdetailed.webp",
+        "gpName": "Lenovo Canadian GP"
       },
       "winner": {
         "drivernumber": 12,
@@ -286,8 +286,8 @@
         "fastestLapDriverId": "hamilton",
         "fastestLapTeamId": "mercedes",
         "fastestLapYear": 2021,
-        "trackImage": null,
-        "gpName": null
+        "trackImage": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026trackmontecarlodetailed.webp",
+        "gpName": "Monaco GP"
       },
       "winner": {
         "drivernumber": 12,
@@ -334,8 +334,8 @@
         "fastestLapDriverId": "max_verstappen",
         "fastestLapTeamId": "red_bull",
         "fastestLapYear": 2023,
-        "trackImage": null,
-        "gpName": null
+        "trackImage": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026trackcatalunyadetailed.webp",
+        "gpName": "MSC Cruises Barcelona-Catalunya GP"
       },
       "winner": {
         "drivernumber": 44,
@@ -382,8 +382,8 @@
         "fastestLapDriverId": "sainz",
         "fastestLapTeamId": "mclaren",
         "fastestLapYear": 2020,
-        "trackImage": null,
-        "gpName": null
+        "trackImage": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026trackspielbergdetailed.webp",
+        "gpName": "Lenovo Austrian GP"
       },
       "winner": {
         "drivernumber": 63,
@@ -430,8 +430,8 @@
         "fastestLapDriverId": "max_verstappen",
         "fastestLapTeamId": "red_bull",
         "fastestLapYear": 2020,
-        "trackImage": null,
-        "gpName": null
+        "trackImage": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026tracksilverstonedetailed.webp",
+        "gpName": "Pirelli British GP"
       },
       "winner": {
         "drivernumber": 16,
@@ -478,8 +478,8 @@
         "fastestLapDriverId": "bottas",
         "fastestLapTeamId": "mercedes",
         "fastestLapYear": 2018,
-        "trackImage": null,
-        "gpName": null
+        "trackImage": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026trackspafrancorchampsdetailed.webp",
+        "gpName": "Moët & Chandon Belgian GP"
       },
       "winner": {
         "drivernumber": 12,
@@ -526,11 +526,11 @@
         "fastestLapDriverId": "hamilton",
         "fastestLapTeamId": "mercedes",
         "fastestLapYear": 2020,
-        "trackImage": null,
-        "gpName": null
+        "trackImage": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026trackhungaroringdetailed.webp",
+        "gpName": "AWS Hungarian GP"
       },
       "winner": {
-        "drivernumber": 4,
+        "drivernumber": 1,
         "fullName": "Lando Norris",
         "teamWinner": "McLaren Formula 1 Team"
       }
@@ -574,11 +574,11 @@
         "fastestLapDriverId": "hamilton",
         "fastestLapTeamId": "mercedes",
         "fastestLapYear": 2021,
-        "trackImage": null,
-        "gpName": null
+        "trackImage": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026trackzandvoortdetailed.webp",
+        "gpName": "Heineken Dutch GP"
       },
       "winner": {
-        "drivernumber": 4,
+        "drivernumber": 1,
         "fullName": "Lando Norris",
         "teamWinner": "McLaren Formula 1 Team"
       }
@@ -622,8 +622,8 @@
         "fastestLapDriverId": "barrichelo",
         "fastestLapTeamId": "ferrari",
         "fastestLapYear": 2004,
-        "trackImage": null,
-        "gpName": null
+        "trackImage": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026trackmonzadetailed.webp",
+        "gpName": "Pirelli Italian GP"
       },
       "winner": {
         "drivernumber": 12,
@@ -670,8 +670,8 @@
         "fastestLapDriverId": null,
         "fastestLapTeamId": null,
         "fastestLapYear": null,
-        "trackImage": null,
-        "gpName": null
+        "trackImage": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026trackmadringdetailed.webp",
+        "gpName": "Tag Heuer Spanish GP"
       },
       "winner": {
         "drivernumber": 12,
@@ -718,8 +718,8 @@
         "fastestLapDriverId": "leclerc",
         "fastestLapTeamId": "ferrari",
         "fastestLapYear": 2019,
-        "trackImage": null,
-        "gpName": null
+        "trackImage": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026trackbakudetailed.webp",
+        "gpName": "Qatar Airways Azerbaijan GP"
       },
       "winner": {
         "drivernumber": 63,
@@ -770,7 +770,7 @@
         "gpName": "Gulf Air Bahrain GP In Malaysia"
       },
       "winner": {
-        "drivernumber": 33,
+        "drivernumber": 3,
         "fullName": "Max Verstappen",
         "teamWinner": "Red Bull Racing"
       }
@@ -814,11 +814,11 @@
         "fastestLapDriverId": "hamilton",
         "fastestLapTeamId": "mercedes",
         "fastestLapYear": 2023,
-        "trackImage": null,
-        "gpName": null
+        "trackImage": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026tracksingaporedetailed.webp",
+        "gpName": "Singapore Airlines Singapore GP"
       },
       "winner": {
-        "drivernumber": 33,
+        "drivernumber": 3,
         "fullName": "Max Verstappen",
         "teamWinner": "Red Bull Racing"
       }
@@ -862,8 +862,8 @@
         "fastestLapDriverId": "leclerc",
         "fastestLapTeamId": "ferrari",
         "fastestLapYear": 2019,
-        "trackImage": null,
-        "gpName": null
+        "trackImage": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026trackaustindetailed.webp",
+        "gpName": "MSC Cruises United States GP"
       },
       "winner": {
         "drivernumber": 12,
@@ -910,10 +910,14 @@
         "fastestLapDriverId": "bottas",
         "fastestLapTeamId": "mercedes",
         "fastestLapYear": 2021,
-        "trackImage": null,
-        "gpName": null
+        "trackImage": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026trackmexicocitydetailed.webp",
+        "gpName": "Mexico City GP"
       },
-      "winner": null
+      "winner": {
+        "drivernumber": 3,
+        "fullName": "Max Verstappen",
+        "teamWinner": "Red Bull Racing"
+      }
     },
     {
       "raceId": "brazilian_2026",
@@ -954,10 +958,14 @@
         "fastestLapDriverId": "bottas",
         "fastestLapTeamId": "mercedes",
         "fastestLapYear": 2018,
-        "trackImage": null,
-        "gpName": null
+        "trackImage": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026trackinterlagosdetailed.webp",
+        "gpName": "MSC Cruises São Paulo GP"
       },
-      "winner": null
+      "winner": {
+        "drivernumber": 1,
+        "fullName": "Lando Norris",
+        "teamWinner": "McLaren Formula 1 Team"
+      }
     },
     {
       "raceId": "las_vegas_2026",
@@ -998,10 +1006,14 @@
         "fastestLapDriverId": "piastri",
         "fastestLapTeamId": "mclaren",
         "fastestLapYear": 2023,
-        "trackImage": null,
-        "gpName": null
+        "trackImage": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026tracklasvegasdetailed.webp",
+        "gpName": "Heineken Las Vegas GP"
       },
-      "winner": null
+      "winner": {
+        "drivernumber": 3,
+        "fullName": "Max Verstappen",
+        "teamWinner": "Red Bull Racing"
+      }
     },
     {
       "raceId": "qatar_2026",
@@ -1042,10 +1054,14 @@
         "fastestLapDriverId": "max_verstappen",
         "fastestLapTeamId": "red_bull",
         "fastestLapYear": 2023,
-        "trackImage": null,
-        "gpName": null
+        "trackImage": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026tracklusaildetailed.webp",
+        "gpName": "Qatar Airways Qatar GP"
       },
-      "winner": null
+      "winner": {
+        "drivernumber": 12,
+        "fullName": "Andrea Kimi Antonelli",
+        "teamWinner": "Mercedes Formula 1 Team"
+      }
     },
     {
       "raceId": "abu_dhabi_2026",
@@ -1086,8 +1102,8 @@
         "fastestLapDriverId": "max_verstappen",
         "fastestLapTeamId": "red_bull",
         "fastestLapYear": 2021,
-        "trackImage": null,
-        "gpName": null
+        "trackImage": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026trackyasmarinacircuitdetailed.webp",
+        "gpName": "Etihad Airways Abu Dhabi GP"
       },
       "winner": null
     }

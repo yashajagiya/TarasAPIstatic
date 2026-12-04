@@ -6,6 +6,7 @@ per-domain concurrency caps, exponential backoff, circuit-breaker, and caching g
 
 Usage:
   python v1/run_v1.py                  # Run all v1 pipelines safely once
+  python v1/run_v1.py --round 22       # Scrape specific round (e.g. Round 22)
   python v1/run_v1.py --stealth        # Maximum safety mode (3.5s - 6.5s delays)
   python v1/run_v1.py --force          # Force re-scraping existing cached sessions
   python v1/run_v1.py --loop           # Continuous scraping mode with polite jitter
@@ -247,15 +248,27 @@ def load_v1_driver_info() -> dict:
                 driver_lookup = {}
                 if isinstance(data, list):
                     for item in data:
-                        driver_data = item.get("driver", item)
+                        driver_data = item.get("hero") or item.get("driver") or item
                         first = driver_data.get("first_name", "")
                         last = driver_data.get("last_name", "")
                         full = driver_data.get("full_name") or f"{first} {last}".strip()
                         abbr = driver_data.get("abbreviation") or driver_data.get("name_acronym", "")
-                        num = driver_data.get("driver_number") or driver_data.get("permanent_number")
+                        num = (
+                            driver_data.get("driver_number")
+                            or driver_data.get("permanent_number")
+                            or driver_data.get("number")
+                        )
                         team = driver_data.get("team_name") or driver_data.get("team", "")
-                        nat = driver_data.get("country_code") or driver_data.get("nationality", "")
-                        portrait = driver_data.get("headshot_url") or driver_data.get("driver_img", "")
+                        nat = (
+                            driver_data.get("country_code")
+                            or driver_data.get("nationality")
+                            or driver_data.get("country", "")
+                        )
+                        portrait = (
+                            driver_data.get("headshot_url")
+                            or driver_data.get("driver_img")
+                            or driver_data.get("driver_image", "")
+                        )
 
                         try:
                             num_int = int(num) if num is not None else None
@@ -506,8 +519,55 @@ def load_v1_schedule() -> List[dict]:
     return []
 
 
-def get_target_weekend(schedule: List[dict], target_date: Optional[str] = None) -> Optional[dict]:
-    """Finds current active or latest weekend from schedule."""
+ROUND_TO_F1_ID = {
+    1: "1279/australia",
+    2: "1280/china",
+    3: "1281/japan",
+    4: "1284/miami",
+    5: "1285/canada",
+    6: "1286/monaco",
+    7: "1287/barcelona-catalunya",
+    8: "1288/austria",
+    9: "1289/great-britain",
+    10: "1290/belgium",
+    11: "1291/hungary",
+    12: "1292/netherlands",
+    13: "1293/italy",
+    14: "1294/spain",
+    15: "1295/azerbaijan",
+    16: "1308/bahrain",
+    17: "1296/singapore",
+    18: "1297/united-states",
+    19: "1298/mexico",
+    20: "1299/brazil",
+    21: "1300/las-vegas",
+    22: "1301/qatar",
+    23: "1302/abu-dhabi",
+}
+
+
+def get_target_weekend(
+    schedule: List[dict],
+    target_date: Optional[str] = None,
+    round_num: Optional[int] = None,
+) -> Optional[dict]:
+    """Finds explicit round or current active/latest weekend from schedule."""
+    if round_num is not None:
+        target_id = ROUND_TO_F1_ID.get(round_num)
+        if not target_id:
+            return None
+        for event in schedule:
+            if event.get("id") == target_id:
+                return event
+        slug = target_id.split("/", 1)[1]
+        return {
+            "id": target_id,
+            "raceName": f"Formula 1 {slug.replace('-', ' ').title()} Grand Prix 2026",
+            "f1siteracename": slug.replace("-", " ").title(),
+            "circuit": {"circuitId": slug, "circuitName": "Official Circuit"},
+            "schedule": {},
+        }
+
     if not target_date:
         target_date = datetime.now().strftime("%Y-%m-%d")
 
@@ -600,9 +660,13 @@ def parse_v1_session_rows(soup: BeautifulSoup, session_name: str) -> List[dict]:
     return parsed
 
 
-async def scrape_v1_active_sessions_async(client: AntiBanClient, force: bool = False) -> bool:
+async def scrape_v1_active_sessions_async(
+    client: AntiBanClient,
+    force: bool = False,
+    round_num: Optional[int] = None,
+) -> bool:
     """
-    Asynchronously checks and scrapes active sessions for the current Grand Prix weekend.
+    Asynchronously checks and scrapes active sessions for the current or requested Grand Prix weekend.
     Uses AntiBanClient with smart caching to skip completed historical sessions.
     """
     schedule = load_v1_schedule()
@@ -610,9 +674,9 @@ async def scrape_v1_active_sessions_async(client: AntiBanClient, force: bool = F
         print("  ⚠️ No schedule found in v1 directories.")
         return False
 
-    event = get_target_weekend(schedule)
+    event = get_target_weekend(schedule, round_num=round_num)
     if not event:
-        print("  ⚠️ No target weekend found.")
+        print(f"  ⚠️ No target weekend found{f' for round {round_num}' if round_num is not None else ''}.")
         return False
 
     event_id = event.get("id")
@@ -712,6 +776,7 @@ async def scrape_v1_active_sessions_async(client: AntiBanClient, force: bool = F
 
 async def run_v1_cycle(
     client: AntiBanClient,
+    round_num: Optional[int] = None,
     skip_standings: bool = False,
     skip_sessions: bool = False,
     force: bool = False,
@@ -738,7 +803,7 @@ async def run_v1_cycle(
     # 2. Active Session Classifications
     if not skip_sessions:
         print("\n[Step 2/3] Checking & Scraping Active Weekend Sessions...")
-        await scrape_v1_active_sessions_async(client, force=force)
+        await scrape_v1_active_sessions_async(client, force=force, round_num=round_num)
     else:
         print("\n[Step 2/3] Session scraping skipped (--skip-sessions).")
 
@@ -816,6 +881,7 @@ async def main_async(args):
         # Run once
         await run_v1_cycle(
             client=client,
+            round_num=args.round,
             skip_standings=args.skip_standings,
             skip_sessions=args.skip_sessions,
             force=args.force,
@@ -832,6 +898,7 @@ async def main_async(args):
                 prior_rate_limits = client.rate_limited_count
                 await run_v1_cycle(
                     client=client,
+                    round_num=args.round,
                     skip_standings=args.skip_standings,
                     skip_sessions=args.skip_sessions,
                     force=args.force,
@@ -858,6 +925,7 @@ async def main_async(args):
 
 def parse_args():
     parser = argparse.ArgumentParser(description="Taras F1 API v1 — Asynchronous Anti-Ban Runner")
+    parser.add_argument("--round", "-r", type=int, default=None, help="Target specific round (e.g. --round 22)")
     parser.add_argument("--loop", "-l", action="store_true", help="Run continuously in a polite jittered loop")
     parser.add_argument("--interval", "-i", type=int, default=300, help="Loop interval in seconds (default: 300)")
     parser.add_argument("--stealth", action="store_true", help="Enable stealth mode with 3.5s - 6.5s delays")

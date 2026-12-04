@@ -232,14 +232,14 @@
     "biography": "Mercedes’ modern F1 revival started with the creation of a works squad for 2010 - the platform for a meteoric rise up the Grand Prix order. The team generated huge excitement from the off with the sensational return of Michael Schumacher, but headlines soon followed on track: three podiums in their debut season, all via Nico Rosberg - who then claimed a breakthrough pole/victory double at China in 2012.",
     "season_2026": {
       "Season Position": "1st",
-      "Season Points": "666",
-      "Grand Prix Races": "21",
-      "Grand Prix Points": "601",
-      "Grand Prix Wins": "12",
-      "Grand Prix Podiums": "24",
-      "Grand Prix Poles": "12",
-      "Grand Prix Top 10s": "36",
-      "DHL Fastest Laps": "10",
+      "Season Points": "709",
+      "Grand Prix Races": "22",
+      "Grand Prix Points": "644",
+      "Grand Prix Wins": "13",
+      "Grand Prix Podiums": "26",
+      "Grand Prix Poles": "13",
+      "Grand Prix Top 10s": "38",
+      "DHL Fastest Laps": "11",
       "DNFs": "4",
       "Sprint Races": "6",
       "Sprint Points": "65",
@@ -249,12 +249,12 @@
       "Sprint Top 10s": "11"
     },
     "team_summary": {
-      "Grands Prix Entered": "350",
-      "Team Points": "8825.5",
-      "Highest Race Finish": "1 (x134)",
-      "Podiums": "220",
-      "Highest Grid Position": "1 (x148)",
-      "Pole Positions": "148",
+      "Grands Prix Entered": "351",
+      "Team Points": "8868.5",
+      "Highest Race Finish": "1 (x135)",
+      "Podiums": "221",
+      "Highest Grid Position": "1 (x149)",
+      "Pole Positions": "149",
       "World Championships": "9"
     },
     "f1_url": "https://www.formula1.com/en/teams/mercedes"
@@ -492,13 +492,13 @@
     "biography": "For many, Ferrari and Formula 1 racing have become inseparable. The only team to have competed in every season since the world championship began, the Prancing Horse has grown from the humble dream of founder Enzo Ferrari to become one of the most iconic and recognised brands in the world. Success came quickly through the likes of Alberto Ascari and John Surtees, and continued – in amongst leaner times – with Niki Lauda in the 1970s and then Michael Schumacher in the 2000s, when Ferrari claimed a then unprecedented five consecutive title doubles, securing their status as the most successful and decorated team in F1 history...",
     "season_2026": {
       "Season Position": "2nd",
-      "Season Points": "517",
-      "Grand Prix Races": "21",
-      "Grand Prix Points": "456",
+      "Season Points": "531",
+      "Grand Prix Races": "22",
+      "Grand Prix Points": "470",
       "Grand Prix Wins": "2",
       "Grand Prix Podiums": "13",
       "Grand Prix Poles": "1",
-      "Grand Prix Top 10s": "38",
+      "Grand Prix Top 10s": "40",
       "DHL Fastest Laps": "6",
       "DNFs": "4",
       "Sprint Races": "6",
@@ -509,8 +509,8 @@
       "Sprint Top 10s": "12"
     },
     "team_summary": {
-      "Grands Prix Entered": "1144",
-      "Team Points": "11192",
+      "Grands Prix Entered": "1145",
+      "Team Points": "11206",
       "Highest Race Finish": "1 (x251)",
       "Podiums": "651",
       "Highest Grid Position": "1 (x255)",
@@ -752,13 +752,13 @@
     "biography": "Red Bull were no strangers to F1 - as sponsors - prior to formally entering as a works team in 2004. Nonetheless, the scale of their success over the following decade was staggering. After a first podium in 2006, the team hit their stride in 2009, claiming six victories and second in the constructors' standings. Over the next four seasons they were a tour de force, claiming consecutive title doubles between 2010 and 2013, with Sebastian Vettel emerging as the sport's youngest quadruple champion. Now they are recapturing that glory with an equally exciting talent – one named Max Verstappen…",
     "season_2026": {
       "Season Position": "3rd",
-      "Season Points": "440",
-      "Grand Prix Races": "21",
-      "Grand Prix Points": "420",
+      "Season Points": "456",
+      "Grand Prix Races": "22",
+      "Grand Prix Points": "436",
       "Grand Prix Wins": "4",
       "Grand Prix Podiums": "16",
       "Grand Prix Poles": "3",
-      "Grand Prix Top 10s": "33",
+      "Grand Prix Top 10s": "35",
       "DHL Fastest Laps": "2",
       "DNFs": "6",
       "Sprint Races": "6",
@@ -769,8 +769,8 @@
       "Sprint Top 10s": "8"
     },
     "team_summary": {
-      "Grands Prix Entered": "439",
-      "Team Points": "8728",
+      "Grands Prix Entered": "440",
+      "Team Points": "8744",
       "Highest Race Finish": "1 (x134)",
       "Podiums": "247",
       "Highest Grid Position": "1 (x114)",
@@ -1012,13 +1012,13 @@
     "biography": "Since entering the sport in 1966 under the guidance and restless endeavour of eponymous founder Bruce, McLaren's success has been nothing short of breathtaking. Five glittering decades have yielded countless victories, pole positions and podiums, not to mention 10 constructors' championships. What's more, some of the sport's greatest drivers made their names with the team, including Emerson Fittipaldi, Ayrton Senna, Mika Hakkinen and Lewis Hamilton...",
     "season_2026": {
       "Season Position": "4th",
-      "Season Points": "431",
-      "Grand Prix Races": "21",
-      "Grand Prix Points": "377",
+      "Season Points": "456",
+      "Grand Prix Races": "22",
+      "Grand Prix Points": "402",
       "Grand Prix Wins": "3",
-      "Grand Prix Podiums": "10",
+      "Grand Prix Podiums": "11",
       "Grand Prix Poles": "4",
-      "Grand Prix Top 10s": "31",
+      "Grand Prix Top 10s": "33",
       "DHL Fastest Laps": "2",
       "DNFs": "4",
       "Sprint Races": "6",
@@ -1029,10 +1029,10 @@
       "Sprint Top 10s": "11"
     },
     "team_summary": {
-      "Grands Prix Entered": "1015",
-      "Team Points": "8214.5",
+      "Grands Prix Entered": "1016",
+      "Team Points": "8239.5",
       "Highest Race Finish": "1 (x206)",
-      "Podiums": "453",
+      "Podiums": "454",
       "Highest Grid Position": "1 (x181)",
       "Pole Positions": "181",
       "World Championships": "10"
@@ -1273,15 +1273,15 @@
     "biography": "Established in 2006 as a squad in which young drivers from Red Bull’s prodigious talent pool could cut their F1 teeth, Racing Bulls – originally named Toro Rosso, then AlphaTauri, then RB – were formed from the ashes of the plucky Minardi team. Sebastian Vettel gave validity to the approach almost immediately, delivering a fairy-tale win in 2008, before going on to enjoy world championship success with parent team Red Bull Racing. Today the ethos of nurturing talent still holds true, though the Italian squad are no longer simply a ‘B team’ but a constructor in their own right...",
     "season_2026": {
       "Season Position": "5th",
-      "Season Points": "114",
-      "Grand Prix Races": "21",
-      "Grand Prix Points": "106",
+      "Season Points": "116",
+      "Grand Prix Races": "22",
+      "Grand Prix Points": "108",
       "Grand Prix Wins": "0",
       "Grand Prix Podiums": "0",
       "Grand Prix Poles": "0",
-      "Grand Prix Top 10s": "25",
+      "Grand Prix Top 10s": "26",
       "DHL Fastest Laps": "1",
-      "DNFs": "3",
+      "DNFs": "4",
       "Sprint Races": "6",
       "Sprint Points": "8",
       "Sprint Wins": "0",
@@ -1290,8 +1290,8 @@
       "Sprint Top 10s": "6"
     },
     "team_summary": {
-      "Grands Prix Entered": "420",
-      "Team Points": "1061",
+      "Grands Prix Entered": "421",
+      "Team Points": "1063",
       "Highest Race Finish": "1 (x2)",
       "Podiums": "6",
       "Highest Grid Position": "1 (x1)",
@@ -1534,7 +1534,7 @@
     "season_2026": {
       "Season Position": "6th",
       "Season Points": "87",
-      "Grand Prix Races": "21",
+      "Grand Prix Races": "22",
       "Grand Prix Points": "85",
       "Grand Prix Wins": "0",
       "Grand Prix Podiums": "0",
@@ -1550,7 +1550,7 @@
       "Sprint Top 10s": "5"
     },
     "team_summary": {
-      "Grands Prix Entered": "413",
+      "Grands Prix Entered": "414",
       "Team Points": "2087",
       "Highest Race Finish": "1 (x21)",
       "Podiums": "60",
@@ -1794,7 +1794,7 @@
     "season_2026": {
       "Season Position": "7th",
       "Season Points": "31",
-      "Grand Prix Races": "21",
+      "Grand Prix Races": "22",
       "Grand Prix Points": "27",
       "Grand Prix Wins": "0",
       "Grand Prix Podiums": "0",
@@ -1810,7 +1810,7 @@
       "Sprint Top 10s": "4"
     },
     "team_summary": {
-      "Grands Prix Entered": "235",
+      "Grands Prix Entered": "236",
       "Team Points": "417",
       "Highest Race Finish": "4 (x2)",
       "Podiums": "0",
@@ -2053,13 +2053,13 @@
     "biography": "Given Audi’s decades of success in global motorsport, it’s hard to believe that 2026 marks the famous German marque’s first foray into Formula 1. Having announced plans to become a power unit supplier back in 2022, their hunger to compete quickly grew – resulting in the acquisition of the Sauber team, now the first-ever Audi works squad.",
     "season_2026": {
       "Season Position": "8th",
-      "Season Points": "28",
-      "Grand Prix Races": "21",
-      "Grand Prix Points": "26",
+      "Season Points": "29",
+      "Grand Prix Races": "22",
+      "Grand Prix Points": "27",
       "Grand Prix Wins": "0",
       "Grand Prix Podiums": "0",
       "Grand Prix Poles": "0",
-      "Grand Prix Top 10s": "9",
+      "Grand Prix Top 10s": "10",
       "DHL Fastest Laps": "0",
       "DNFs": "4",
       "Sprint Races": "6",
@@ -2070,8 +2070,8 @@
       "Sprint Top 10s": "2"
     },
     "team_summary": {
-      "Grands Prix Entered": "21",
-      "Team Points": "28",
+      "Grands Prix Entered": "22",
+      "Team Points": "29",
       "Highest Race Finish": "8 (x5)",
       "Podiums": "0",
       "Highest Grid Position": "4 (x1)",
@@ -2314,7 +2314,7 @@
     "season_2026": {
       "Season Position": "9th",
       "Season Points": "16",
-      "Grand Prix Races": "21",
+      "Grand Prix Races": "22",
       "Grand Prix Points": "16",
       "Grand Prix Wins": "0",
       "Grand Prix Podiums": "0",
@@ -2330,7 +2330,7 @@
       "Sprint Top 10s": "1"
     },
     "team_summary": {
-      "Grands Prix Entered": "872",
+      "Grands Prix Entered": "873",
       "Team Points": "3784",
       "Highest Race Finish": "1 (x114)",
       "Podiums": "245",
@@ -2574,14 +2574,14 @@
     "season_2026": {
       "Season Position": "10th",
       "Season Points": "7",
-      "Grand Prix Races": "21",
+      "Grand Prix Races": "22",
       "Grand Prix Points": "7",
       "Grand Prix Wins": "0",
       "Grand Prix Podiums": "0",
       "Grand Prix Poles": "0",
       "Grand Prix Top 10s": "3",
       "DHL Fastest Laps": "0",
-      "DNFs": "21",
+      "DNFs": "23",
       "Sprint Races": "6",
       "Sprint Points": "0",
       "Sprint Wins": "0",
@@ -2590,7 +2590,7 @@
       "Sprint Top 10s": "0"
     },
     "team_summary": {
-      "Grands Prix Entered": "173",
+      "Grands Prix Entered": "174",
       "Team Points": "870",
       "Highest Race Finish": "1 (x1)",
       "Podiums": "12",
@@ -2834,7 +2834,7 @@
     "season_2026": {
       "Season Position": "11th",
       "Season Points": "0",
-      "Grand Prix Races": "21",
+      "Grand Prix Races": "22",
       "Grand Prix Points": "0",
       "Grand Prix Wins": "0",
       "Grand Prix Podiums": "0",
@@ -2850,7 +2850,7 @@
       "Sprint Top 10s": "0"
     },
     "team_summary": {
-      "Grands Prix Entered": "21",
+      "Grands Prix Entered": "22",
       "Team Points": "0",
       "Highest Race Finish": "13 (x1)",
       "Podiums": "0",
