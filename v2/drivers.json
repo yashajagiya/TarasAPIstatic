@@ -20,7 +20,7 @@
     },
     "standings": {
       "rank": 1,
-      "points": 427,
+      "points": 442,
       "races": [
         {
           "round": 1,
@@ -218,9 +218,9 @@
           "round": 25,
           "race_code": "UAE",
           "race_name": "Etihad Airways Abu Dhabi Grand Prix",
-          "played": false,
-          "points": 0,
-          "display_value": ""
+          "played": true,
+          "points": 15,
+          "display_value": "15"
         }
       ]
     },
@@ -295,7 +295,7 @@
     },
     "standings": {
       "rank": 2,
-      "points": 316,
+      "points": 341,
       "races": [
         {
           "round": 1,
@@ -493,9 +493,9 @@
           "round": 25,
           "race_code": "UAE",
           "race_name": "Etihad Airways Abu Dhabi Grand Prix",
-          "played": false,
-          "points": 0,
-          "display_value": ""
+          "played": true,
+          "points": 25,
+          "display_value": "25"
         }
       ]
     },
@@ -567,7 +567,7 @@
     },
     "standings": {
       "rank": 3,
-      "points": 282,
+      "points": 294,
       "races": [
         {
           "round": 1,
@@ -765,9 +765,9 @@
           "round": 25,
           "race_code": "UAE",
           "race_name": "Etihad Airways Abu Dhabi Grand Prix",
-          "played": false,
-          "points": 0,
-          "display_value": ""
+          "played": true,
+          "points": 12,
+          "display_value": "12"
         }
       ]
     },
@@ -821,276 +821,6 @@
     "f1_url": "https://www.formula1.com/en/drivers/george-russell"
   },
   {
-    "id": "lewis-hamilton",
-    "number": 44,
-    "code": "HAM",
-    "name": "Lewis Hamilton",
-    "first_name": "Lewis",
-    "last_name": "Hamilton",
-    "nationality": "United Kingdom",
-    "team": {
-      "id": "ferrari",
-      "name": "Ferrari",
-      "color_argb": "0xFFE8002D",
-      "color_hex": "#E8002D",
-      "accessible_color": "#5c0012"
-    },
-    "images": {
-      "portrait": "https://media.formula1.com/image/upload/c_fill,w_720/q_auto/v1740000001/common/f1/2026/ferrari/lewham01/2026ferrarilewham01right.webp",
-      "number_logo": "https://media.formula1.com/image/upload/e_trim/c_fit,h_742/q_auto/v1740000001/common/f1/2026/ferrari/lewham01/2026ferrarilewham01numberwhite.webp"
-    },
-    "standings": {
-      "rank": 4,
-      "points": 275,
-      "races": [
-        {
-          "round": 1,
-          "race_code": "AUS",
-          "race_name": "Qatar Airways Australian Grand Prix",
-          "played": true,
-          "points": 12,
-          "display_value": "12"
-        },
-        {
-          "round": 2,
-          "race_code": "CHN",
-          "race_name": "Heineken Chinese Grand Prix",
-          "played": true,
-          "points": 21,
-          "display_value": "21"
-        },
-        {
-          "round": 3,
-          "race_code": "JPN",
-          "race_name": "Aramco Japanese Grand Prix",
-          "played": true,
-          "points": 8,
-          "display_value": "8"
-        },
-        {
-          "round": 4,
-          "race_code": "BRN",
-          "race_name": "Gulf Air Bahrain Grand Prix",
-          "played": false,
-          "points": 0,
-          "display_value": ""
-        },
-        {
-          "round": 5,
-          "race_code": "SAU",
-          "race_name": "STC Saudi Arabian Grand Prix",
-          "played": false,
-          "points": 0,
-          "display_value": ""
-        },
-        {
-          "round": 6,
-          "race_code": "MIA",
-          "race_name": "Crypto.com Miami Grand Prix",
-          "played": true,
-          "points": 10,
-          "display_value": "10"
-        },
-        {
-          "round": 7,
-          "race_code": "CAN",
-          "race_name": "Lenovo Canadian Grand Prix",
-          "played": true,
-          "points": 21,
-          "display_value": "21"
-        },
-        {
-          "round": 8,
-          "race_code": "MCO",
-          "race_name": "Monaco Grand Prix",
-          "played": true,
-          "points": 18,
-          "display_value": "18"
-        },
-        {
-          "round": 9,
-          "race_code": "BAR",
-          "race_name": "MSC Cruises Barcelona-Catalunya Grand Prix",
-          "played": true,
-          "points": 25,
-          "display_value": "25"
-        },
-        {
-          "round": 10,
-          "race_code": "AUT",
-          "race_name": "Lenovo Austrian Grand Prix",
-          "played": true,
-          "points": 10,
-          "display_value": "10"
-        },
-        {
-          "round": 11,
-          "race_code": "GBR",
-          "race_name": "Pirelli British Grand Prix",
-          "played": true,
-          "points": 22,
-          "display_value": "22"
-        },
-        {
-          "round": 12,
-          "race_code": "BEL",
-          "race_name": "Moët & Chandon Belgian Grand Prix",
-          "played": true,
-          "points": 12,
-          "display_value": "12"
-        },
-        {
-          "round": 13,
-          "race_code": "HUN",
-          "race_name": "AWS Hungarian Grand Prix",
-          "played": true,
-          "points": 10,
-          "display_value": "10"
-        },
-        {
-          "round": 14,
-          "race_code": "NLD",
-          "race_name": "Heineken Dutch Grand Prix",
-          "played": true,
-          "points": 14,
-          "display_value": "14"
-        },
-        {
-          "round": 15,
-          "race_code": "ITA",
-          "race_name": "Pirelli Italian Grand Prix",
-          "played": true,
-          "points": 8,
-          "display_value": "8"
-        },
-        {
-          "round": 16,
-          "race_code": "ESP",
-          "race_name": "Tag Heuer Spanish Grand Prix",
-          "played": true,
-          "points": 0,
-          "display_value": "-"
-        },
-        {
-          "round": 17,
-          "race_code": "AZE",
-          "race_name": "Qatar Airways Azerbaijan Grand Prix",
-          "played": true,
-          "points": 8,
-          "display_value": "8"
-        },
-        {
-          "round": 18,
-          "race_code": "MYS",
-          "race_name": "Gulf Air Bahrain Grand Prix in Malaysia",
-          "played": true,
-          "points": 15,
-          "display_value": "15"
-        },
-        {
-          "round": 19,
-          "race_code": "SGP",
-          "race_name": "Singapore Airlines Singapore Grand Prix",
-          "played": true,
-          "points": 15,
-          "display_value": "15"
-        },
-        {
-          "round": 20,
-          "race_code": "USA",
-          "race_name": "MSC Cruises United States Grand Prix",
-          "played": true,
-          "points": 12,
-          "display_value": "12"
-        },
-        {
-          "round": 21,
-          "race_code": "MEX",
-          "race_name": "Mexico City Grand Prix",
-          "played": true,
-          "points": 18,
-          "display_value": "18"
-        },
-        {
-          "round": 22,
-          "race_code": "BRA",
-          "race_name": "MSC Cruises São Paulo Grand Prix",
-          "played": true,
-          "points": 2,
-          "display_value": "2"
-        },
-        {
-          "round": 23,
-          "race_code": "LAS",
-          "race_name": "Heineken Las Vegas Grand Prix",
-          "played": true,
-          "points": 6,
-          "display_value": "6"
-        },
-        {
-          "round": 24,
-          "race_code": "QAT",
-          "race_name": "Qatar Airways Qatar Grand Prix",
-          "played": true,
-          "points": 8,
-          "display_value": "8"
-        },
-        {
-          "round": 25,
-          "race_code": "UAE",
-          "race_name": "Etihad Airways Abu Dhabi Grand Prix",
-          "played": false,
-          "points": 0,
-          "display_value": ""
-        }
-      ]
-    },
-    "biography": {
-      "date_of_birth": "07/01/1985",
-      "place_of_birth": "Stevenage, England",
-      "quote": {
-        "text": "DRIVING A SCUDERIA FERRARI HP CAR FOR THE FIRST TIME WAS ONE OF THE BEST FEELINGS OF MY LIFE.",
-        "author": "Lewis Hamilton"
-      },
-      "paragraphs": [
-        "‘Still I Rise’ – these are the words emblazoned across the back of Lewis Hamilton’s helmet and tattooed across his shoulders, and ever since annihilating expectations with one of the greatest rookie performances in F1 history in 2007, that’s pretty much all he’s done.",
-        "In a stellar Formula 1 career spanning spells with McLaren, Mercedes and Ferrari, Hamilton has risen to the top of the all-time pole positions list ahead of his hero Ayrton Senna, surged into first place in the wins column surpassing the inimitable Michael Schumacher, and matched the legendary German’s seven world titles.",
-        "Is he the G.O.A.T? Few would deny that he’s in the conversation – and what’s more he’s got there his way, twinning his relentless speed with a refusal to conform to stereotypes for how a racing driver should think, dress or behave.",
-        "Respect is hard earned in F1, but Hamilton – Sir Lewis Hamilton to be precise – has it from every one of his peers. Why? Because they know that whatever the track, whatever the conditions, whatever the situation, when his visor goes down and the lights go out, it’s Hammertime.",
-        "Yes, he may now be in the most challenging phase of his Formula 1 journey – a tough first season with Ferrari was his first not to feature a Sunday podium appearance – but with a Scuderia Grand Prix win now under his belt, few doubt Hamilton still has more to add to the F1 history books."
-      ]
-    },
-    "season_2026": {
-      "Season Position": "4th",
-      "Season Points": "275",
-      "Grand Prix Races": "22",
-      "Grand Prix Points": "248",
-      "Grand Prix Wins": "1",
-      "Grand Prix Podiums": "7",
-      "Grand Prix Poles": "1",
-      "Grand Prix Top 10s": "21",
-      "DHL Fastest Laps": "2",
-      "DNFs": "1",
-      "Sprint Races": "6",
-      "Sprint Points": "27",
-      "Sprint Wins": "0",
-      "Sprint Podiums": "3",
-      "Sprint Poles": "1",
-      "Sprint Top 10s": "6"
-    },
-    "career_stats": {
-      "Grands Prix Entered": "402",
-      "Career Points": "5293.5",
-      "Highest Race Finish": "1 (x106)",
-      "Podiums": "209",
-      "Highest Grid Position": "1 (x105)",
-      "Pole Positions": "105",
-      "World Championships": "7",
-      "DNFs": "35"
-    },
-    "f1_url": "https://www.formula1.com/en/drivers/lewis-hamilton"
-  },
-  {
     "id": "lando-norris",
     "number": 1,
     "code": "NOR",
@@ -1110,8 +840,8 @@
       "number_logo": "https://media.formula1.com/image/upload/e_trim/c_fit,h_742/q_auto/v1740000001/common/f1/2026/mclaren/lannor01/2026mclarenlannor01numberwhite.webp"
     },
     "standings": {
-      "rank": 5,
-      "points": 274,
+      "rank": 4,
+      "points": 284,
       "races": [
         {
           "round": 1,
@@ -1309,9 +1039,9 @@
           "round": 25,
           "race_code": "UAE",
           "race_name": "Etihad Airways Abu Dhabi Grand Prix",
-          "played": false,
-          "points": 0,
-          "display_value": ""
+          "played": true,
+          "points": 10,
+          "display_value": "10"
         }
       ]
     },
@@ -1364,6 +1094,276 @@
     "f1_url": "https://www.formula1.com/en/drivers/lando-norris"
   },
   {
+    "id": "lewis-hamilton",
+    "number": 44,
+    "code": "HAM",
+    "name": "Lewis Hamilton",
+    "first_name": "Lewis",
+    "last_name": "Hamilton",
+    "nationality": "United Kingdom",
+    "team": {
+      "id": "ferrari",
+      "name": "Ferrari",
+      "color_argb": "0xFFE8002D",
+      "color_hex": "#E8002D",
+      "accessible_color": "#5c0012"
+    },
+    "images": {
+      "portrait": "https://media.formula1.com/image/upload/c_fill,w_720/q_auto/v1740000001/common/f1/2026/ferrari/lewham01/2026ferrarilewham01right.webp",
+      "number_logo": "https://media.formula1.com/image/upload/e_trim/c_fit,h_742/q_auto/v1740000001/common/f1/2026/ferrari/lewham01/2026ferrarilewham01numberwhite.webp"
+    },
+    "standings": {
+      "rank": 5,
+      "points": 283,
+      "races": [
+        {
+          "round": 1,
+          "race_code": "AUS",
+          "race_name": "Qatar Airways Australian Grand Prix",
+          "played": true,
+          "points": 12,
+          "display_value": "12"
+        },
+        {
+          "round": 2,
+          "race_code": "CHN",
+          "race_name": "Heineken Chinese Grand Prix",
+          "played": true,
+          "points": 21,
+          "display_value": "21"
+        },
+        {
+          "round": 3,
+          "race_code": "JPN",
+          "race_name": "Aramco Japanese Grand Prix",
+          "played": true,
+          "points": 8,
+          "display_value": "8"
+        },
+        {
+          "round": 4,
+          "race_code": "BRN",
+          "race_name": "Gulf Air Bahrain Grand Prix",
+          "played": false,
+          "points": 0,
+          "display_value": ""
+        },
+        {
+          "round": 5,
+          "race_code": "SAU",
+          "race_name": "STC Saudi Arabian Grand Prix",
+          "played": false,
+          "points": 0,
+          "display_value": ""
+        },
+        {
+          "round": 6,
+          "race_code": "MIA",
+          "race_name": "Crypto.com Miami Grand Prix",
+          "played": true,
+          "points": 10,
+          "display_value": "10"
+        },
+        {
+          "round": 7,
+          "race_code": "CAN",
+          "race_name": "Lenovo Canadian Grand Prix",
+          "played": true,
+          "points": 21,
+          "display_value": "21"
+        },
+        {
+          "round": 8,
+          "race_code": "MCO",
+          "race_name": "Monaco Grand Prix",
+          "played": true,
+          "points": 18,
+          "display_value": "18"
+        },
+        {
+          "round": 9,
+          "race_code": "BAR",
+          "race_name": "MSC Cruises Barcelona-Catalunya Grand Prix",
+          "played": true,
+          "points": 25,
+          "display_value": "25"
+        },
+        {
+          "round": 10,
+          "race_code": "AUT",
+          "race_name": "Lenovo Austrian Grand Prix",
+          "played": true,
+          "points": 10,
+          "display_value": "10"
+        },
+        {
+          "round": 11,
+          "race_code": "GBR",
+          "race_name": "Pirelli British Grand Prix",
+          "played": true,
+          "points": 22,
+          "display_value": "22"
+        },
+        {
+          "round": 12,
+          "race_code": "BEL",
+          "race_name": "Moët & Chandon Belgian Grand Prix",
+          "played": true,
+          "points": 12,
+          "display_value": "12"
+        },
+        {
+          "round": 13,
+          "race_code": "HUN",
+          "race_name": "AWS Hungarian Grand Prix",
+          "played": true,
+          "points": 10,
+          "display_value": "10"
+        },
+        {
+          "round": 14,
+          "race_code": "NLD",
+          "race_name": "Heineken Dutch Grand Prix",
+          "played": true,
+          "points": 14,
+          "display_value": "14"
+        },
+        {
+          "round": 15,
+          "race_code": "ITA",
+          "race_name": "Pirelli Italian Grand Prix",
+          "played": true,
+          "points": 8,
+          "display_value": "8"
+        },
+        {
+          "round": 16,
+          "race_code": "ESP",
+          "race_name": "Tag Heuer Spanish Grand Prix",
+          "played": true,
+          "points": 0,
+          "display_value": "-"
+        },
+        {
+          "round": 17,
+          "race_code": "AZE",
+          "race_name": "Qatar Airways Azerbaijan Grand Prix",
+          "played": true,
+          "points": 8,
+          "display_value": "8"
+        },
+        {
+          "round": 18,
+          "race_code": "MYS",
+          "race_name": "Gulf Air Bahrain Grand Prix in Malaysia",
+          "played": true,
+          "points": 15,
+          "display_value": "15"
+        },
+        {
+          "round": 19,
+          "race_code": "SGP",
+          "race_name": "Singapore Airlines Singapore Grand Prix",
+          "played": true,
+          "points": 15,
+          "display_value": "15"
+        },
+        {
+          "round": 20,
+          "race_code": "USA",
+          "race_name": "MSC Cruises United States Grand Prix",
+          "played": true,
+          "points": 12,
+          "display_value": "12"
+        },
+        {
+          "round": 21,
+          "race_code": "MEX",
+          "race_name": "Mexico City Grand Prix",
+          "played": true,
+          "points": 18,
+          "display_value": "18"
+        },
+        {
+          "round": 22,
+          "race_code": "BRA",
+          "race_name": "MSC Cruises São Paulo Grand Prix",
+          "played": true,
+          "points": 2,
+          "display_value": "2"
+        },
+        {
+          "round": 23,
+          "race_code": "LAS",
+          "race_name": "Heineken Las Vegas Grand Prix",
+          "played": true,
+          "points": 6,
+          "display_value": "6"
+        },
+        {
+          "round": 24,
+          "race_code": "QAT",
+          "race_name": "Qatar Airways Qatar Grand Prix",
+          "played": true,
+          "points": 8,
+          "display_value": "8"
+        },
+        {
+          "round": 25,
+          "race_code": "UAE",
+          "race_name": "Etihad Airways Abu Dhabi Grand Prix",
+          "played": true,
+          "points": 8,
+          "display_value": "8"
+        }
+      ]
+    },
+    "biography": {
+      "date_of_birth": "07/01/1985",
+      "place_of_birth": "Stevenage, England",
+      "quote": {
+        "text": "DRIVING A SCUDERIA FERRARI HP CAR FOR THE FIRST TIME WAS ONE OF THE BEST FEELINGS OF MY LIFE.",
+        "author": "Lewis Hamilton"
+      },
+      "paragraphs": [
+        "‘Still I Rise’ – these are the words emblazoned across the back of Lewis Hamilton’s helmet and tattooed across his shoulders, and ever since annihilating expectations with one of the greatest rookie performances in F1 history in 2007, that’s pretty much all he’s done.",
+        "In a stellar Formula 1 career spanning spells with McLaren, Mercedes and Ferrari, Hamilton has risen to the top of the all-time pole positions list ahead of his hero Ayrton Senna, surged into first place in the wins column surpassing the inimitable Michael Schumacher, and matched the legendary German’s seven world titles.",
+        "Is he the G.O.A.T? Few would deny that he’s in the conversation – and what’s more he’s got there his way, twinning his relentless speed with a refusal to conform to stereotypes for how a racing driver should think, dress or behave.",
+        "Respect is hard earned in F1, but Hamilton – Sir Lewis Hamilton to be precise – has it from every one of his peers. Why? Because they know that whatever the track, whatever the conditions, whatever the situation, when his visor goes down and the lights go out, it’s Hammertime.",
+        "Yes, he may now be in the most challenging phase of his Formula 1 journey – a tough first season with Ferrari was his first not to feature a Sunday podium appearance – but with a Scuderia Grand Prix win now under his belt, few doubt Hamilton still has more to add to the F1 history books."
+      ]
+    },
+    "season_2026": {
+      "Season Position": "4th",
+      "Season Points": "275",
+      "Grand Prix Races": "22",
+      "Grand Prix Points": "248",
+      "Grand Prix Wins": "1",
+      "Grand Prix Podiums": "7",
+      "Grand Prix Poles": "1",
+      "Grand Prix Top 10s": "21",
+      "DHL Fastest Laps": "2",
+      "DNFs": "1",
+      "Sprint Races": "6",
+      "Sprint Points": "27",
+      "Sprint Wins": "0",
+      "Sprint Podiums": "3",
+      "Sprint Poles": "1",
+      "Sprint Top 10s": "6"
+    },
+    "career_stats": {
+      "Grands Prix Entered": "402",
+      "Career Points": "5293.5",
+      "Highest Race Finish": "1 (x106)",
+      "Podiums": "209",
+      "Highest Grid Position": "1 (x105)",
+      "Pole Positions": "105",
+      "World Championships": "7",
+      "DNFs": "35"
+    },
+    "f1_url": "https://www.formula1.com/en/drivers/lewis-hamilton"
+  },
+  {
     "id": "charles-leclerc",
     "number": 16,
     "code": "LEC",
@@ -1384,7 +1384,7 @@
     },
     "standings": {
       "rank": 6,
-      "points": 256,
+      "points": 262,
       "races": [
         {
           "round": 1,
@@ -1582,9 +1582,9 @@
           "round": 25,
           "race_code": "UAE",
           "race_name": "Etihad Airways Abu Dhabi Grand Prix",
-          "played": false,
-          "points": 0,
-          "display_value": ""
+          "played": true,
+          "points": 6,
+          "display_value": "6"
         }
       ]
     },
@@ -1656,7 +1656,7 @@
     },
     "standings": {
       "rank": 7,
-      "points": 182,
+      "points": 200,
       "races": [
         {
           "round": 1,
@@ -1854,9 +1854,9 @@
           "round": 25,
           "race_code": "UAE",
           "race_name": "Etihad Airways Abu Dhabi Grand Prix",
-          "played": false,
-          "points": 0,
-          "display_value": ""
+          "played": true,
+          "points": 18,
+          "display_value": "18"
         }
       ]
     },
@@ -1929,7 +1929,7 @@
     },
     "standings": {
       "rank": 8,
-      "points": 126,
+      "points": 130,
       "races": [
         {
           "round": 1,
@@ -2127,9 +2127,9 @@
           "round": 25,
           "race_code": "UAE",
           "race_name": "Etihad Airways Abu Dhabi Grand Prix",
-          "played": false,
-          "points": 0,
-          "display_value": ""
+          "played": true,
+          "points": 4,
+          "display_value": "4"
         }
       ]
     },
@@ -2401,9 +2401,9 @@
           "round": 25,
           "race_code": "UAE",
           "race_name": "Etihad Airways Abu Dhabi Grand Prix",
-          "played": false,
+          "played": true,
           "points": 0,
-          "display_value": ""
+          "display_value": "-"
         }
       ]
     },
@@ -2477,7 +2477,7 @@
     },
     "standings": {
       "rank": 10,
-      "points": 52,
+      "points": 54,
       "races": [
         {
           "round": 1,
@@ -2675,9 +2675,9 @@
           "round": 25,
           "race_code": "UAE",
           "race_name": "Etihad Airways Abu Dhabi Grand Prix",
-          "played": false,
-          "points": 0,
-          "display_value": ""
+          "played": true,
+          "points": 2,
+          "display_value": "2"
         }
       ]
     },
@@ -2946,9 +2946,9 @@
           "round": 25,
           "race_code": "UAE",
           "race_name": "Etihad Airways Abu Dhabi Grand Prix",
-          "played": false,
+          "played": true,
           "points": 0,
-          "display_value": ""
+          "display_value": "-"
         }
       ]
     },
@@ -3215,9 +3215,9 @@
           "round": 25,
           "race_code": "UAE",
           "race_name": "Etihad Airways Abu Dhabi Grand Prix",
-          "played": false,
+          "played": true,
           "points": 0,
-          "display_value": ""
+          "display_value": "-"
         }
       ]
     },
@@ -3287,7 +3287,7 @@
     },
     "standings": {
       "rank": 13,
-      "points": 23,
+      "points": 24,
       "races": [
         {
           "round": 1,
@@ -3485,9 +3485,9 @@
           "round": 25,
           "race_code": "UAE",
           "race_name": "Etihad Airways Abu Dhabi Grand Prix",
-          "played": false,
-          "points": 0,
-          "display_value": ""
+          "played": true,
+          "points": 1,
+          "display_value": "1"
         }
       ]
     },
@@ -3757,9 +3757,9 @@
           "round": 25,
           "race_code": "UAE",
           "race_name": "Etihad Airways Abu Dhabi Grand Prix",
-          "played": false,
+          "played": true,
           "points": 0,
-          "display_value": ""
+          "display_value": "-"
         }
       ]
     },
@@ -4028,9 +4028,9 @@
           "round": 25,
           "race_code": "UAE",
           "race_name": "Etihad Airways Abu Dhabi Grand Prix",
-          "played": false,
+          "played": true,
           "points": 0,
-          "display_value": ""
+          "display_value": "-"
         }
       ]
     },
@@ -4298,9 +4298,9 @@
           "round": 25,
           "race_code": "UAE",
           "race_name": "Etihad Airways Abu Dhabi Grand Prix",
-          "played": false,
+          "played": true,
           "points": 0,
-          "display_value": ""
+          "display_value": "-"
         }
       ]
     },
@@ -4841,9 +4841,9 @@
           "round": 25,
           "race_code": "UAE",
           "race_name": "Etihad Airways Abu Dhabi Grand Prix",
-          "played": false,
+          "played": true,
           "points": 0,
-          "display_value": ""
+          "display_value": "-"
         }
       ]
     },
@@ -5111,9 +5111,9 @@
           "round": 25,
           "race_code": "UAE",
           "race_name": "Etihad Airways Abu Dhabi Grand Prix",
-          "played": false,
+          "played": true,
           "points": 0,
-          "display_value": ""
+          "display_value": "-"
         }
       ]
     },
@@ -5653,9 +5653,9 @@
           "round": 25,
           "race_code": "UAE",
           "race_name": "Etihad Airways Abu Dhabi Grand Prix",
-          "played": false,
+          "played": true,
           "points": 0,
-          "display_value": ""
+          "display_value": "-"
         }
       ]
     },
@@ -5922,9 +5922,9 @@
           "round": 25,
           "race_code": "UAE",
           "race_name": "Etihad Airways Abu Dhabi Grand Prix",
-          "played": false,
+          "played": true,
           "points": 0,
-          "display_value": ""
+          "display_value": "-"
         }
       ]
     },
@@ -6192,9 +6192,9 @@
           "round": 25,
           "race_code": "UAE",
           "race_name": "Etihad Airways Abu Dhabi Grand Prix",
-          "played": false,
+          "played": true,
           "points": 0,
-          "display_value": ""
+          "display_value": "-"
         }
       ]
     },

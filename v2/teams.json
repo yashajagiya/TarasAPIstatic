@@ -25,7 +25,7 @@
     ],
     "standings": {
       "rank": 1,
-      "points": 709,
+      "points": 736,
       "races": [
         {
           "round": 1,
@@ -223,9 +223,9 @@
           "round": 25,
           "race_code": "UAE",
           "race_name": "Etihad Airways Abu Dhabi Grand Prix",
-          "played": false,
-          "points": 0,
-          "display_value": ""
+          "played": true,
+          "points": 27,
+          "display_value": "27"
         }
       ]
     },
@@ -285,7 +285,7 @@
     ],
     "standings": {
       "rank": 2,
-      "points": 531,
+      "points": 545,
       "races": [
         {
           "round": 1,
@@ -483,9 +483,9 @@
           "round": 25,
           "race_code": "UAE",
           "race_name": "Etihad Airways Abu Dhabi Grand Prix",
-          "played": false,
-          "points": 0,
-          "display_value": ""
+          "played": true,
+          "points": 14,
+          "display_value": "14"
         }
       ]
     },
@@ -545,7 +545,7 @@
     ],
     "standings": {
       "rank": 3,
-      "points": 456,
+      "points": 485,
       "races": [
         {
           "round": 1,
@@ -743,9 +743,9 @@
           "round": 25,
           "race_code": "UAE",
           "race_name": "Etihad Airways Abu Dhabi Grand Prix",
-          "played": false,
-          "points": 0,
-          "display_value": ""
+          "played": true,
+          "points": 29,
+          "display_value": "29"
         }
       ]
     },
@@ -805,7 +805,7 @@
     ],
     "standings": {
       "rank": 4,
-      "points": 456,
+      "points": 484,
       "races": [
         {
           "round": 1,
@@ -1003,9 +1003,9 @@
           "round": 25,
           "race_code": "UAE",
           "race_name": "Etihad Airways Abu Dhabi Grand Prix",
-          "played": false,
-          "points": 0,
-          "display_value": ""
+          "played": true,
+          "points": 28,
+          "display_value": "28"
         }
       ]
     },
@@ -1264,9 +1264,9 @@
           "round": 25,
           "race_code": "UAE",
           "race_name": "Etihad Airways Abu Dhabi Grand Prix",
-          "played": false,
+          "played": true,
           "points": 0,
-          "display_value": ""
+          "display_value": "-"
         }
       ]
     },
@@ -1326,7 +1326,7 @@
     ],
     "standings": {
       "rank": 6,
-      "points": 87,
+      "points": 89,
       "races": [
         {
           "round": 1,
@@ -1524,9 +1524,9 @@
           "round": 25,
           "race_code": "UAE",
           "race_name": "Etihad Airways Abu Dhabi Grand Prix",
-          "played": false,
-          "points": 0,
-          "display_value": ""
+          "played": true,
+          "points": 2,
+          "display_value": "2"
         }
       ]
     },
@@ -1586,7 +1586,7 @@
     ],
     "standings": {
       "rank": 7,
-      "points": 31,
+      "points": 32,
       "races": [
         {
           "round": 1,
@@ -1784,9 +1784,9 @@
           "round": 25,
           "race_code": "UAE",
           "race_name": "Etihad Airways Abu Dhabi Grand Prix",
-          "played": false,
-          "points": 0,
-          "display_value": ""
+          "played": true,
+          "points": 1,
+          "display_value": "1"
         }
       ]
     },
@@ -2044,9 +2044,9 @@
           "round": 25,
           "race_code": "UAE",
           "race_name": "Etihad Airways Abu Dhabi Grand Prix",
-          "played": false,
+          "played": true,
           "points": 0,
-          "display_value": ""
+          "display_value": "-"
         }
       ]
     },
@@ -2304,9 +2304,9 @@
           "round": 25,
           "race_code": "UAE",
           "race_name": "Etihad Airways Abu Dhabi Grand Prix",
-          "played": false,
+          "played": true,
           "points": 0,
-          "display_value": ""
+          "display_value": "-"
         }
       ]
     },
@@ -2564,9 +2564,9 @@
           "round": 25,
           "race_code": "UAE",
           "race_name": "Etihad Airways Abu Dhabi Grand Prix",
-          "played": false,
+          "played": true,
           "points": 0,
-          "display_value": ""
+          "display_value": "-"
         }
       ]
     },
@@ -2824,9 +2824,9 @@
           "round": 25,
           "race_code": "UAE",
           "race_name": "Etihad Airways Abu Dhabi Grand Prix",
-          "played": false,
+          "played": true,
           "points": 0,
-          "display_value": ""
+          "display_value": "-"
         }
       ]
     },
