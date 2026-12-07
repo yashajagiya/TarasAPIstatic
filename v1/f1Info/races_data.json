@@ -1722,9 +1722,9 @@
       "round": 23,
       "url": "https://en.wikipedia.org/wiki/2026_Abu_Dhabi_Grand_Prix",
       "fast_lap": {
-        "fast_lap": null,
-        "fast_lap_driver_id": null,
-        "fast_lap_team_id": null
+        "fast_lap": "1:27.335",
+        "fast_lap_driver_id": "max_verstappen",
+        "fast_lap_team_id": "red_bull"
       },
       "circuit": {
         "circuitId": "yas_marina",
@@ -1740,8 +1740,25 @@
         "fastestLapYear": 2021,
         "url": "https://en.wikipedia.org/wiki/Yas_Marina_Circuit"
       },
-      "winner": null,
-      "teamWinner": null
+      "winner": {
+        "driverId": "max_verstappen",
+        "name": "Max",
+        "surname": "Verstappen",
+        "country": "Netherlands",
+        "birthday": "1997-09-30",
+        "number": 3,
+        "shortName": "VER",
+        "url": "https://en.wikipedia.org/wiki/Max_Verstappen"
+      },
+      "teamWinner": {
+        "teamId": "red_bull",
+        "teamName": "Red Bull Racing",
+        "country": "Austria",
+        "firstAppearance": 2005,
+        "constructorsChampionships": 6,
+        "driversChampionships": 8,
+        "url": "https://en.wikipedia.org/wiki/Red_Bull_Racing"
+      }
     }
   ]
 }

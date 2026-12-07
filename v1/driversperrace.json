@@ -11,8 +11,8 @@
       "team_name": "Mercedes",
       "nationality": "Italy",
       "championshipPts": {
-        "value": 427,
-        "displayValue": "427"
+        "value": 442,
+        "displayValue": "442"
       },
       "races": [
         {
@@ -186,9 +186,9 @@
         {
           "name": "UAE",
           "displayName": "Etihad Airways Abu Dhabi Grand Prix",
-          "played": false,
-          "value": 0,
-          "displayValue": ""
+          "played": true,
+          "value": 15,
+          "displayValue": "15"
         }
       ]
     },
@@ -201,8 +201,8 @@
       "team_name": "Red Bull Racing",
       "nationality": "Netherlands",
       "championshipPts": {
-        "value": 316,
-        "displayValue": "316"
+        "value": 341,
+        "displayValue": "341"
       },
       "races": [
         {
@@ -376,9 +376,9 @@
         {
           "name": "UAE",
           "displayName": "Etihad Airways Abu Dhabi Grand Prix",
-          "played": false,
-          "value": 0,
-          "displayValue": ""
+          "played": true,
+          "value": 25,
+          "displayValue": "25"
         }
       ]
     },
@@ -391,8 +391,8 @@
       "team_name": "Mercedes",
       "nationality": "Britain",
       "championshipPts": {
-        "value": 282,
-        "displayValue": "282"
+        "value": 294,
+        "displayValue": "294"
       },
       "races": [
         {
@@ -566,204 +566,14 @@
         {
           "name": "UAE",
           "displayName": "Etihad Airways Abu Dhabi Grand Prix",
-          "played": false,
-          "value": 0,
-          "displayValue": ""
+          "played": true,
+          "value": 12,
+          "displayValue": "12"
         }
       ]
     },
     {
       "rank": 4,
-      "driver_number": 44,
-      "name": "Lewis Hamilton",
-      "shortName": "L. Hamilton",
-      "abbreviation": "HAM",
-      "team_name": "Ferrari",
-      "nationality": "Britain",
-      "championshipPts": {
-        "value": 275,
-        "displayValue": "275"
-      },
-      "races": [
-        {
-          "name": "AUS",
-          "displayName": "Qatar Airways Australian Grand Prix",
-          "played": true,
-          "value": 12,
-          "displayValue": "12"
-        },
-        {
-          "name": "CHN",
-          "displayName": "Heineken Chinese Grand Prix",
-          "played": true,
-          "value": 21,
-          "displayValue": "21"
-        },
-        {
-          "name": "JPN",
-          "displayName": "Aramco Japanese Grand Prix",
-          "played": true,
-          "value": 8,
-          "displayValue": "8"
-        },
-        {
-          "name": "BRN",
-          "displayName": "Gulf Air Bahrain Grand Prix",
-          "played": false,
-          "value": 0,
-          "displayValue": ""
-        },
-        {
-          "name": "SAU",
-          "displayName": "STC Saudi Arabian Grand Prix",
-          "played": false,
-          "value": 0,
-          "displayValue": ""
-        },
-        {
-          "name": "MIA",
-          "displayName": "Crypto.com Miami Grand Prix",
-          "played": true,
-          "value": 10,
-          "displayValue": "10"
-        },
-        {
-          "name": "CAN",
-          "displayName": "Lenovo Canadian Grand Prix",
-          "played": true,
-          "value": 21,
-          "displayValue": "21"
-        },
-        {
-          "name": "MCO",
-          "displayName": "Monaco Grand Prix",
-          "played": true,
-          "value": 18,
-          "displayValue": "18"
-        },
-        {
-          "name": "BAR",
-          "displayName": "MSC Cruises Barcelona-Catalunya Grand Prix",
-          "played": true,
-          "value": 25,
-          "displayValue": "25"
-        },
-        {
-          "name": "AUT",
-          "displayName": "Lenovo Austrian Grand Prix",
-          "played": true,
-          "value": 10,
-          "displayValue": "10"
-        },
-        {
-          "name": "GBR",
-          "displayName": "Pirelli British Grand Prix",
-          "played": true,
-          "value": 22,
-          "displayValue": "22"
-        },
-        {
-          "name": "BEL",
-          "displayName": "Moët & Chandon Belgian Grand Prix",
-          "played": true,
-          "value": 12,
-          "displayValue": "12"
-        },
-        {
-          "name": "HUN",
-          "displayName": "AWS Hungarian Grand Prix",
-          "played": true,
-          "value": 10,
-          "displayValue": "10"
-        },
-        {
-          "name": "NLD",
-          "displayName": "Heineken Dutch Grand Prix",
-          "played": true,
-          "value": 14,
-          "displayValue": "14"
-        },
-        {
-          "name": "ITA",
-          "displayName": "Pirelli Italian Grand Prix",
-          "played": true,
-          "value": 8,
-          "displayValue": "8"
-        },
-        {
-          "name": "ESP",
-          "displayName": "Tag Heuer Spanish Grand Prix",
-          "played": true,
-          "value": 0,
-          "displayValue": "-"
-        },
-        {
-          "name": "AZE",
-          "displayName": "Qatar Airways Azerbaijan Grand Prix",
-          "played": true,
-          "value": 8,
-          "displayValue": "8"
-        },
-        {
-          "name": "MYS",
-          "displayName": "Gulf Air Bahrain Grand Prix in Malaysia",
-          "played": true,
-          "value": 15,
-          "displayValue": "15"
-        },
-        {
-          "name": "SGP",
-          "displayName": "Singapore Airlines Singapore Grand Prix",
-          "played": true,
-          "value": 15,
-          "displayValue": "15"
-        },
-        {
-          "name": "USA",
-          "displayName": "MSC Cruises United States Grand Prix",
-          "played": true,
-          "value": 12,
-          "displayValue": "12"
-        },
-        {
-          "name": "MEX",
-          "displayName": "Mexico City Grand Prix",
-          "played": true,
-          "value": 18,
-          "displayValue": "18"
-        },
-        {
-          "name": "BRA",
-          "displayName": "MSC Cruises São Paulo Grand Prix",
-          "played": true,
-          "value": 2,
-          "displayValue": "2"
-        },
-        {
-          "name": "LAS",
-          "displayName": "Heineken Las Vegas Grand Prix",
-          "played": true,
-          "value": 6,
-          "displayValue": "6"
-        },
-        {
-          "name": "QAT",
-          "displayName": "Qatar Airways Qatar Grand Prix",
-          "played": true,
-          "value": 8,
-          "displayValue": "8"
-        },
-        {
-          "name": "UAE",
-          "displayName": "Etihad Airways Abu Dhabi Grand Prix",
-          "played": false,
-          "value": 0,
-          "displayValue": ""
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "driver_number": 1,
       "name": "Lando Norris",
       "shortName": "L. Norris",
@@ -771,8 +581,8 @@
       "team_name": "McLaren",
       "nationality": "Britain",
       "championshipPts": {
-        "value": 274,
-        "displayValue": "274"
+        "value": 284,
+        "displayValue": "284"
       },
       "races": [
         {
@@ -946,9 +756,199 @@
         {
           "name": "UAE",
           "displayName": "Etihad Airways Abu Dhabi Grand Prix",
+          "played": true,
+          "value": 10,
+          "displayValue": "10"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "driver_number": 44,
+      "name": "Lewis Hamilton",
+      "shortName": "L. Hamilton",
+      "abbreviation": "HAM",
+      "team_name": "Ferrari",
+      "nationality": "Britain",
+      "championshipPts": {
+        "value": 283,
+        "displayValue": "283"
+      },
+      "races": [
+        {
+          "name": "AUS",
+          "displayName": "Qatar Airways Australian Grand Prix",
+          "played": true,
+          "value": 12,
+          "displayValue": "12"
+        },
+        {
+          "name": "CHN",
+          "displayName": "Heineken Chinese Grand Prix",
+          "played": true,
+          "value": 21,
+          "displayValue": "21"
+        },
+        {
+          "name": "JPN",
+          "displayName": "Aramco Japanese Grand Prix",
+          "played": true,
+          "value": 8,
+          "displayValue": "8"
+        },
+        {
+          "name": "BRN",
+          "displayName": "Gulf Air Bahrain Grand Prix",
           "played": false,
           "value": 0,
           "displayValue": ""
+        },
+        {
+          "name": "SAU",
+          "displayName": "STC Saudi Arabian Grand Prix",
+          "played": false,
+          "value": 0,
+          "displayValue": ""
+        },
+        {
+          "name": "MIA",
+          "displayName": "Crypto.com Miami Grand Prix",
+          "played": true,
+          "value": 10,
+          "displayValue": "10"
+        },
+        {
+          "name": "CAN",
+          "displayName": "Lenovo Canadian Grand Prix",
+          "played": true,
+          "value": 21,
+          "displayValue": "21"
+        },
+        {
+          "name": "MCO",
+          "displayName": "Monaco Grand Prix",
+          "played": true,
+          "value": 18,
+          "displayValue": "18"
+        },
+        {
+          "name": "BAR",
+          "displayName": "MSC Cruises Barcelona-Catalunya Grand Prix",
+          "played": true,
+          "value": 25,
+          "displayValue": "25"
+        },
+        {
+          "name": "AUT",
+          "displayName": "Lenovo Austrian Grand Prix",
+          "played": true,
+          "value": 10,
+          "displayValue": "10"
+        },
+        {
+          "name": "GBR",
+          "displayName": "Pirelli British Grand Prix",
+          "played": true,
+          "value": 22,
+          "displayValue": "22"
+        },
+        {
+          "name": "BEL",
+          "displayName": "Moët & Chandon Belgian Grand Prix",
+          "played": true,
+          "value": 12,
+          "displayValue": "12"
+        },
+        {
+          "name": "HUN",
+          "displayName": "AWS Hungarian Grand Prix",
+          "played": true,
+          "value": 10,
+          "displayValue": "10"
+        },
+        {
+          "name": "NLD",
+          "displayName": "Heineken Dutch Grand Prix",
+          "played": true,
+          "value": 14,
+          "displayValue": "14"
+        },
+        {
+          "name": "ITA",
+          "displayName": "Pirelli Italian Grand Prix",
+          "played": true,
+          "value": 8,
+          "displayValue": "8"
+        },
+        {
+          "name": "ESP",
+          "displayName": "Tag Heuer Spanish Grand Prix",
+          "played": true,
+          "value": 0,
+          "displayValue": "-"
+        },
+        {
+          "name": "AZE",
+          "displayName": "Qatar Airways Azerbaijan Grand Prix",
+          "played": true,
+          "value": 8,
+          "displayValue": "8"
+        },
+        {
+          "name": "MYS",
+          "displayName": "Gulf Air Bahrain Grand Prix in Malaysia",
+          "played": true,
+          "value": 15,
+          "displayValue": "15"
+        },
+        {
+          "name": "SGP",
+          "displayName": "Singapore Airlines Singapore Grand Prix",
+          "played": true,
+          "value": 15,
+          "displayValue": "15"
+        },
+        {
+          "name": "USA",
+          "displayName": "MSC Cruises United States Grand Prix",
+          "played": true,
+          "value": 12,
+          "displayValue": "12"
+        },
+        {
+          "name": "MEX",
+          "displayName": "Mexico City Grand Prix",
+          "played": true,
+          "value": 18,
+          "displayValue": "18"
+        },
+        {
+          "name": "BRA",
+          "displayName": "MSC Cruises São Paulo Grand Prix",
+          "played": true,
+          "value": 2,
+          "displayValue": "2"
+        },
+        {
+          "name": "LAS",
+          "displayName": "Heineken Las Vegas Grand Prix",
+          "played": true,
+          "value": 6,
+          "displayValue": "6"
+        },
+        {
+          "name": "QAT",
+          "displayName": "Qatar Airways Qatar Grand Prix",
+          "played": true,
+          "value": 8,
+          "displayValue": "8"
+        },
+        {
+          "name": "UAE",
+          "displayName": "Etihad Airways Abu Dhabi Grand Prix",
+          "played": true,
+          "value": 8,
+          "displayValue": "8"
         }
       ]
     },
@@ -961,8 +961,8 @@
       "team_name": "Ferrari",
       "nationality": "Monaco",
       "championshipPts": {
-        "value": 256,
-        "displayValue": "256"
+        "value": 262,
+        "displayValue": "262"
       },
       "races": [
         {
@@ -1136,9 +1136,9 @@
         {
           "name": "UAE",
           "displayName": "Etihad Airways Abu Dhabi Grand Prix",
-          "played": false,
-          "value": 0,
-          "displayValue": ""
+          "played": true,
+          "value": 6,
+          "displayValue": "6"
         }
       ]
     },
@@ -1151,8 +1151,8 @@
       "team_name": "McLaren",
       "nationality": "Australia",
       "championshipPts": {
-        "value": 182,
-        "displayValue": "182"
+        "value": 200,
+        "displayValue": "200"
       },
       "races": [
         {
@@ -1326,9 +1326,9 @@
         {
           "name": "UAE",
           "displayName": "Etihad Airways Abu Dhabi Grand Prix",
-          "played": false,
-          "value": 0,
-          "displayValue": ""
+          "played": true,
+          "value": 18,
+          "displayValue": "18"
         }
       ]
     },
@@ -1341,8 +1341,8 @@
       "team_name": "Red Bull Racing",
       "nationality": "France",
       "championshipPts": {
-        "value": 126,
-        "displayValue": "126"
+        "value": 130,
+        "displayValue": "130"
       },
       "races": [
         {
@@ -1516,9 +1516,9 @@
         {
           "name": "UAE",
           "displayName": "Etihad Airways Abu Dhabi Grand Prix",
-          "played": false,
-          "value": 0,
-          "displayValue": ""
+          "played": true,
+          "value": 4,
+          "displayValue": "4"
         }
       ]
     },
@@ -1706,9 +1706,9 @@
         {
           "name": "UAE",
           "displayName": "Etihad Airways Abu Dhabi Grand Prix",
-          "played": false,
+          "played": true,
           "value": 0,
-          "displayValue": ""
+          "displayValue": "-"
         }
       ]
     },
@@ -1721,8 +1721,8 @@
       "team_name": "Alpine",
       "nationality": "France",
       "championshipPts": {
-        "value": 52,
-        "displayValue": "52"
+        "value": 54,
+        "displayValue": "54"
       },
       "races": [
         {
@@ -1896,9 +1896,9 @@
         {
           "name": "UAE",
           "displayName": "Etihad Airways Abu Dhabi Grand Prix",
-          "played": false,
-          "value": 0,
-          "displayValue": ""
+          "played": true,
+          "value": 2,
+          "displayValue": "2"
         }
       ]
     },
@@ -2086,9 +2086,9 @@
         {
           "name": "UAE",
           "displayName": "Etihad Airways Abu Dhabi Grand Prix",
-          "played": false,
+          "played": true,
           "value": 0,
-          "displayValue": ""
+          "displayValue": "-"
         }
       ]
     },
@@ -2276,9 +2276,9 @@
         {
           "name": "UAE",
           "displayName": "Etihad Airways Abu Dhabi Grand Prix",
-          "played": false,
+          "played": true,
           "value": 0,
-          "displayValue": ""
+          "displayValue": "-"
         }
       ]
     },
@@ -2291,8 +2291,8 @@
       "team_name": "Haas F1 Team",
       "nationality": "Britain",
       "championshipPts": {
-        "value": 23,
-        "displayValue": "23"
+        "value": 24,
+        "displayValue": "24"
       },
       "races": [
         {
@@ -2466,9 +2466,9 @@
         {
           "name": "UAE",
           "displayName": "Etihad Airways Abu Dhabi Grand Prix",
-          "played": false,
-          "value": 0,
-          "displayValue": ""
+          "played": true,
+          "value": 1,
+          "displayValue": "1"
         }
       ]
     },
@@ -2656,9 +2656,9 @@
         {
           "name": "UAE",
           "displayName": "Etihad Airways Abu Dhabi Grand Prix",
-          "played": false,
+          "played": true,
           "value": 0,
-          "displayValue": ""
+          "displayValue": "-"
         }
       ]
     },
@@ -2846,9 +2846,9 @@
         {
           "name": "UAE",
           "displayName": "Etihad Airways Abu Dhabi Grand Prix",
-          "played": false,
+          "played": true,
           "value": 0,
-          "displayValue": ""
+          "displayValue": "-"
         }
       ]
     },
@@ -3036,9 +3036,9 @@
         {
           "name": "UAE",
           "displayName": "Etihad Airways Abu Dhabi Grand Prix",
-          "played": false,
+          "played": true,
           "value": 0,
-          "displayValue": ""
+          "displayValue": "-"
         }
       ]
     },
@@ -3416,9 +3416,9 @@
         {
           "name": "UAE",
           "displayName": "Etihad Airways Abu Dhabi Grand Prix",
-          "played": false,
+          "played": true,
           "value": 0,
-          "displayValue": ""
+          "displayValue": "-"
         }
       ]
     },
@@ -3606,9 +3606,9 @@
         {
           "name": "UAE",
           "displayName": "Etihad Airways Abu Dhabi Grand Prix",
-          "played": false,
+          "played": true,
           "value": 0,
-          "displayValue": ""
+          "displayValue": "-"
         }
       ]
     },
@@ -4176,9 +4176,9 @@
         {
           "name": "UAE",
           "displayName": "Etihad Airways Abu Dhabi Grand Prix",
-          "played": false,
+          "played": true,
           "value": 0,
-          "displayValue": ""
+          "displayValue": "-"
         }
       ]
     },
@@ -4366,9 +4366,9 @@
         {
           "name": "UAE",
           "displayName": "Etihad Airways Abu Dhabi Grand Prix",
-          "played": false,
+          "played": true,
           "value": 0,
-          "displayValue": ""
+          "displayValue": "-"
         }
       ]
     },
@@ -4556,9 +4556,9 @@
         {
           "name": "UAE",
           "displayName": "Etihad Airways Abu Dhabi Grand Prix",
-          "played": false,
+          "played": true,
           "value": 0,
-          "displayValue": ""
+          "displayValue": "-"
         }
       ]
     },
@@ -4746,9 +4746,9 @@
         {
           "name": "UAE",
           "displayName": "Etihad Airways Abu Dhabi Grand Prix",
-          "played": false,
+          "played": true,
           "value": 0,
-          "displayValue": ""
+          "displayValue": "-"
         }
       ]
     }

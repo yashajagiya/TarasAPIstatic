@@ -15,8 +15,8 @@
         "logo": ""
       },
       "points": {
-        "value": 709,
-        "displayValue": "709"
+        "value": 736,
+        "displayValue": "736"
       },
       "races": [
         {
@@ -190,9 +190,9 @@
         {
           "name": "UAE",
           "displayName": "Etihad Airways Abu Dhabi Grand Prix",
-          "played": false,
-          "value": 0,
-          "displayValue": ""
+          "played": true,
+          "value": 27,
+          "displayValue": "27"
         }
       ]
     },
@@ -209,8 +209,8 @@
         "logo": ""
       },
       "points": {
-        "value": 531,
-        "displayValue": "531"
+        "value": 545,
+        "displayValue": "545"
       },
       "races": [
         {
@@ -384,9 +384,9 @@
         {
           "name": "UAE",
           "displayName": "Etihad Airways Abu Dhabi Grand Prix",
-          "played": false,
-          "value": 0,
-          "displayValue": ""
+          "played": true,
+          "value": 14,
+          "displayValue": "14"
         }
       ]
     },
@@ -403,8 +403,8 @@
         "logo": ""
       },
       "points": {
-        "value": 456,
-        "displayValue": "456"
+        "value": 485,
+        "displayValue": "485"
       },
       "races": [
         {
@@ -578,9 +578,9 @@
         {
           "name": "UAE",
           "displayName": "Etihad Airways Abu Dhabi Grand Prix",
-          "played": false,
-          "value": 0,
-          "displayValue": ""
+          "played": true,
+          "value": 29,
+          "displayValue": "29"
         }
       ]
     },
@@ -597,8 +597,8 @@
         "logo": ""
       },
       "points": {
-        "value": 456,
-        "displayValue": "456"
+        "value": 484,
+        "displayValue": "484"
       },
       "races": [
         {
@@ -772,9 +772,9 @@
         {
           "name": "UAE",
           "displayName": "Etihad Airways Abu Dhabi Grand Prix",
-          "played": false,
-          "value": 0,
-          "displayValue": ""
+          "played": true,
+          "value": 28,
+          "displayValue": "28"
         }
       ]
     },
@@ -966,9 +966,9 @@
         {
           "name": "UAE",
           "displayName": "Etihad Airways Abu Dhabi Grand Prix",
-          "played": false,
+          "played": true,
           "value": 0,
-          "displayValue": ""
+          "displayValue": "-"
         }
       ]
     },
@@ -985,8 +985,8 @@
         "logo": ""
       },
       "points": {
-        "value": 87,
-        "displayValue": "87"
+        "value": 89,
+        "displayValue": "89"
       },
       "races": [
         {
@@ -1160,9 +1160,9 @@
         {
           "name": "UAE",
           "displayName": "Etihad Airways Abu Dhabi Grand Prix",
-          "played": false,
-          "value": 0,
-          "displayValue": ""
+          "played": true,
+          "value": 2,
+          "displayValue": "2"
         }
       ]
     },
@@ -1179,8 +1179,8 @@
         "logo": ""
       },
       "points": {
-        "value": 31,
-        "displayValue": "31"
+        "value": 32,
+        "displayValue": "32"
       },
       "races": [
         {
@@ -1354,9 +1354,9 @@
         {
           "name": "UAE",
           "displayName": "Etihad Airways Abu Dhabi Grand Prix",
-          "played": false,
-          "value": 0,
-          "displayValue": ""
+          "played": true,
+          "value": 1,
+          "displayValue": "1"
         }
       ]
     },
@@ -1548,9 +1548,9 @@
         {
           "name": "UAE",
           "displayName": "Etihad Airways Abu Dhabi Grand Prix",
-          "played": false,
+          "played": true,
           "value": 0,
-          "displayValue": ""
+          "displayValue": "-"
         }
       ]
     },
@@ -1742,9 +1742,9 @@
         {
           "name": "UAE",
           "displayName": "Etihad Airways Abu Dhabi Grand Prix",
-          "played": false,
+          "played": true,
           "value": 0,
-          "displayValue": ""
+          "displayValue": "-"
         }
       ]
     },
@@ -1936,9 +1936,9 @@
         {
           "name": "UAE",
           "displayName": "Etihad Airways Abu Dhabi Grand Prix",
-          "played": false,
+          "played": true,
           "value": 0,
-          "displayValue": ""
+          "displayValue": "-"
         }
       ]
     },
@@ -2130,9 +2130,9 @@
         {
           "name": "UAE",
           "displayName": "Etihad Airways Abu Dhabi Grand Prix",
-          "played": false,
+          "played": true,
           "value": 0,
-          "displayValue": ""
+          "displayValue": "-"
         }
       ]
     }
